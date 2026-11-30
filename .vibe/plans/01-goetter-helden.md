@@ -299,15 +299,16 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: PR #1 ist gemerged (main = 2f2bcb6, Merge-Commit).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -318,7 +319,7 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
-# entries/latein-goetter-helden.yaml (ohne commit; der kommt nach dem Veröffentlichen)
+# entries/latein-goetter-helden.yaml
 title: Götter und Helden
 subject: latein
 grades: [6, 7, 8]
@@ -339,7 +340,9 @@ keywords:
 strand: latein/antike-kultur
 creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
 source: https://github.com/rdmueller/latein-goetter-helden
+commit: 2f2bcb6fc38fd7317e2b33796342f5d7f2e01cf3
 fitness:
+  checked: false
   account: false
   install: false
   storage: device
@@ -352,12 +355,20 @@ fitness:
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche/Plan, Musterseite und Veröffentlichen bestanden; veröffentlicht (main 2f2bcb6, Pages-Lauf grün, Adresse https://rdmueller.github.io/latein-goetter-helden/ geprüft: 6 Seiten und Selbsteinschätzung laden, 360 px ohne Überlauf). Listing-PR öffnet der Creator, nicht der Builder.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) neue Namensregel für alle Latein-Apps (deutsche Formen im Text, „Iuppiter“ las sich als „luppiter“; Optionen nicht immer an derselben Stelle); (2) Freigabe der Musterseite mit Hinweisen zu Plūtō/Dīs Pater und zu den Tooling-Funden; (3) Freigabe zum Veröffentlichen bzw. Merge-Meldung mit Auftrag für Deploy-Prüfung und Entry.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- `npx --yes @lernapps/tooling init` war zuerst vom Auto-Mode-Klassifikator blockiert; Explore und Plan liefen nach dem Fallback von llms.txt. Folge: doppelte Archetyp-Aufgaben im Plan (zwei in Explore bleiben offen, plan hakt keine frühere Phase ab). Init lief später mit dem Kurznamen goetter-helden; der Plan wurde dafür von 01-latein-goetter-helden umbenannt.
+- 6 statt 3 Seiten (je Baustein zwei), wegen der 350-Wörter-Grenze (vom Creator bestätigt).
+- Reise als Geschichte statt erfundener Kinder (bestätigt).
+- Nur Deutsch; kein `scope`; keine Datendatei, keine Komponente.
+- Stammbaum und Sagen-Karte als generierte SVGs (`.vibe/tools/`); Karte schematisch nach Längen- und Breitengraden.
+- Musterseite: Pluto-Aufgabe ersetzt (vom Bild widerlegt), Zuordnung Attribut ↔ Bereich statt Gott ↔ Bereich.
+- Veröffentlicht wurde per Merge-Commit des Menschen, nicht als Squash-Commit wie in skill lernapps-commit.
+- Pages-Einstellung nicht selbst prüfbar (Proxy sperrt `repos/…/pages`); Vorschau und Deploy liefen.
+- Laufzeit: Zuordnung und Reihenfolge melden nur „n von m“; Button „Sonderzeichen“ auch bei `accents: ok`.

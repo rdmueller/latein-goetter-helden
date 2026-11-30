@@ -5,7 +5,8 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Explainer „Götter und Helden“ für Latein als 2. Fremdsprache (Gymnasium, 1. und 2. Lernjahr), Strang-App
+Explainer „Götter und Helden“ (App-ID `latein-goetter-helden` = Paketname in `package.json`, Speicherpräfix
+`lernapps:latein-goetter-helden:`) für Latein als 2. Fremdsprache (Gymnasium, 1. und 2. Lernjahr), Strang-App
 `latein/antike-kultur`. Bauauftrag lernapps/apps#541.
 
 ## Curriculum
