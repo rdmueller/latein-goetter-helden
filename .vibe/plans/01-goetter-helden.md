@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -116,7 +116,8 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
       decisions".
 - [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
+- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
 - [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
@@ -124,16 +125,18 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
       with "(guess)".
 - [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
+- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Plan: freigegeben. 6 Seiten (2 je Baustein) passen, Odysseus gehört laut Karte (iCan von trojanischer-krieg) hinein. Die Reise als Geschichte ohne erfundene Kinder: ja. Barocci und Rubens sind gemeinfrei, mit Nachweis.
 
 ### Answers
 
@@ -161,21 +164,23 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
 
 ### Tasks
 
-- [x] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
 - [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan: freigegeben. 6 Seiten (2 je Baustein) passen … Die Reise als Geschichte ohne erfundene Kinder: ja.
 
 ### Content method
 
@@ -213,7 +218,9 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
 **Kapitel 2 später:** neue Seiten unter `kapitel-2/`; der Stammbaum bekommt eine Zeile „Helden der griechischen Sagen“ (Herculēs, Thēseus, Daedalus, Īcarus …), die Karte Orte des Kults (Delphi, Tempel auf dem Kapitol). Filme nur beschrieben, keine Filmbilder.
 
 **Code-Aufgaben (per `plan add`, sobald init läuft):** pattern: Seite 1.1 Götterfamilie mit Stammbaum-Stufe 1. pages: 1.2, 1.3, 1.4, 1.5, 1.6 (je eine Aufgabe), dann Selbsteinschätzung.
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -231,22 +238,33 @@ page, which a link. -->
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+      `.agents/skills/lernapps-explainer/references/blocks.md` and
+      `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
+      `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Musterseite 1.1 Götterfamilie (kapitel-1/goetterfamilie): Einstieg, Stammbaum-SVG Stufe 1, Erzählung, Wörter für die Übungen, mindestens 4 Übungen mit Rückmeldung
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite 1.2 Griechisch und römisch: Stammbaum Stufe 2, Tabelle, Merke-Kasten Unterschiede, Übungen
+- [ ] Seite 1.3 Troja: Bildleiste, Kasten Sage oder Geschichte, Stammbaum Helden-Zeile, Sagen-Karte Stufe 1, Übungen
+- [ ] Seite 1.4 Odysseus: Sagen-Karte mit Weg des Odysseus, Stationen, Übungen
+- [ ] Seite 1.5 Aenēās: Gemälde Barocci mit Nachweis, Karte mit Weg des Aenēās, Stammbaum Venus bis Iūlus, Übungen
+- [ ] Seite 1.6 Rōmulus und Remus: Gemälde Rubens mit Nachweis, Stammbaum fertig, Merke 753, Übungen, Rückblick Kapitel 1
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
@@ -264,7 +282,8 @@ page, which a link. -->
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
