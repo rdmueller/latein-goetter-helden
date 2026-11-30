@@ -5,59 +5,129 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Götter und Helden“ für Latein als 2. Fremdsprache (Gymnasium, 1. und 2. Lernjahr), Strang-App
+`latein/antike-kultur`. Bauauftrag lernapps/apps#541.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Lernlandkarte `latein` (https://lernapps.net/apps/map/latein.json), Strang `antike-kultur`. Die Karte stützt sich
+  auf HE (Lehrplan G9 Latein L2, KC 2011), BY (LehrplanPLUS Latein 6–10) und NW (KLP Latein Sek I G9 2019); die
+  Fundstellen stehen als Kommentare an jedem Baustein in `map/latein.yaml` von lernapps/apps.
+- Richtstufe 5-6 = 1. und 2. Lernjahr (BY Klasse 6–7, HE/NW Klasse 7–8); 7-8 = 3. Lernjahr.
+- Kein Material des Creators; Inhalt aus Karte, antiken Texten (nur Inhalt) und Wikipedia.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `kapitel-1` „Vom Olymp nach Troja und Rom“ (Stufe 5-6):
+
+| Seite (Datei) | Baustein | Ich kann … |
+|---|---|---|
+| `kapitel-1/goetterfamilie.yaml` | `roemische-goetter` | die wichtigsten griechischen und römischen Götter mit ihren Aufgaben und Kennzeichen nennen (Teil 1: Sāturnus und seine Kinder) |
+| `kapitel-1/goetter-griechisch-roemisch.yaml` | `roemische-goetter` | dito (Teil 2: Kinder des Iuppiter, Unterschiede der Kulte) |
+| `kapitel-1/troja.yaml` | `trojanischer-krieg` | die Sage vom Trojanischen Krieg … wiedergeben (Teil 1: Krieg) |
+| `kapitel-1/odysseus.yaml` | `trojanischer-krieg` | dito (Teil 2: Irrfahrten des Odysseus) |
+| `kapitel-1/aeneas.yaml` | `gruendungsmythos` | die Sage von Aeneas … erzählen (Teil 1: Aenēās) |
+| `kapitel-1/romulus-und-remus.yaml` | `gruendungsmythos` | dito (Teil 2: Rōmulus und Remus, Selbstbild der Römer) |
+
+Kapitel 2 `kapitel-2` „Sagen, Kult und Bilder“ (7-8, späteres Inkrement): `griechische-sagen`, `religion-und-kult`,
+`rezeption-in-kunst-und-film`. Keine Wiederholungsseite: alle `requires` liegen in der App.
+
+Exercise ids: kurz, sprechend, pro Seite eindeutig (z. B. `einstieg-blitz`, `bereiche-zuordnen`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite, in dieser Reihenfolge (Section-ids fest, Titel passend zur Seite):
+
+1. `einstieg` – ein Satz „Auf dieser Seite …“ + Station der Reise, dann eine Einstiegsaufgabe (meist
+   `single-choice`), die man mit Alltagswissen lösen kann; Rückmeldung mit Grund.
+2. `erklaerung` – Bild (Stammbaum-Stufe der Seite, ab 1.3 auch Sagen-Karte), Erzählung in kurzen Absätzen (höchstens
+   4 Textblöcke am Stück), Tabelle griechisch | römisch (2 Spalten), ggf. `note` „Merke“.
+3. `woerter` – `vocabulary` „Wörter für die Übungen“ (`languages: { source: de, target: la }`): jeder lateinische
+   Name, der in einer Übung vorkommt, mit Makrons, `gender`, Genitiv in `forms`, Aussprache in `note`.
+4. `uebung` – mindestens 4 Übungen von leicht nach schwer, Mischung wechselt; höchstens die Hälfte ratbare Typen.
+5. `ausblick` – ein Satz zur nächsten Station (letzte Seite: Rückblick auf das Kapitel).
+
+Länge: höchstens 350 Wörter Lesetext und 350 Wörter in Aufgaben je Seite.
+
+Geschichte: keine erfundenen Personen. Die Reise selbst trägt die Seiten: Olymp → Troja → Irrfahrten → Karthāgō →
+Latium → Rom. Jede Seite endet an der nächsten Station.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: du. Kurze Sätze für Klasse 6/7.
+- **Römische Namen** lateinisch mit Makrons: Iuppiter (Gen. Iovis), Iūnō, Neptūnus, Plūtō, Cerēs, Vesta, Sāturnus,
+  Ops, Minerva, Mārs, Apollō, Diāna, Mercurius, Vulcānus, Venus, Bacchus (auch Līber, nur nennen), Iānus, Aenēās,
+  Anchīsēs, Iūlus, Rōmulus, Remus, Amūlius, Faustulus, Tiberis, lupa, Palātium, Latium, Alba Longa, Carthāgō, Dīdō.
+- **Griechische Namen** in deutscher Schreibung ohne Makrons: Zeus, Hera, Poseidon, Hades, Demeter, Hestia, Kronos,
+  Rhea, Athene, Ares, Apollon, Artemis, Hermes, Hephaistos, Aphrodite, Dionysos, Achill, Hektor, Odysseus, Helena,
+  Paris.
+- „Troja“ im deutschen Text; lateinisch nur wenn nötig *Trōia*. Numitor kommt nicht vor.
+- Paar-Übungen: Apollō/Apollon als „Name bleibt gleich“ kennzeichnen (eindeutig, Regel 8).
+- Plūtō: römischer Name für Hades; nicht mit dem Zwergplaneten verwechseln.
+- Sage/Mythos = Erzählung, nicht Geschichte: Troja, Aenēās, Rōmulus und Remus immer als Sage kennzeichnen;
+  753 v. Chr. = „nach römischer Überlieferung“.
+- Götter paarweise nennen, aber nie „Mārs ist Ares“: „Die Römer setzten Mārs mit Ares gleich“.
+- Begriffe: Attribut (Kennzeichen, das eine Figur auf Bildern trägt), Sage, Mythos, Stammbaum, Olymp, Unterwelt.
+- Aussprache restituiert: c = k (Cerēs „Kéres“), v = w (Vesta „Westa“), ae = „ai“, i vor Vokal = j (Iūnō „Juno“).
+- Übungsfelder (Frage, Option, info, explanation, Paare, cue) ohne Markdown, keine Sternchen.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+| Muster | Form | Beispiel |
+|---|---|---|
+| Einstieg aus dem Alltag | `single-choice` vor der Erklärung, Antwort aus Alltagswissen ableitbar | `goetterfamilie.yaml` `einstieg-gewitter` |
+| Bereich zuordnen | `matching` Gott ↔ Bereich, rechte Seite ≤ 35 Zeichen | `goetterfamilie.yaml` `bereiche-zuordnen` |
+| Situation → Gott | `single-choice`: ein Mensch bittet um etwas; falsche Optionen sind echte Verwechslungen | `goetterfamilie.yaml` `ernte-bitten` |
+| Römischen Namen schreiben | `language-task` `to-target`, `languages: { source: de, target: la }`, `form: { accents: ok, case: ok }`, Aufgabentext „Makrons musst du nicht schreiben.“ | `goetterfamilie.yaml` `roemische-namen` |
+| Sage ordnen | `ordering` der Stationen (4–6 Einträge) | `goetterfamilie.yaml` `sage-ordnen` |
+| Stimmt das? | `true-false` mit Grund in `explanation`; v. a. Mythos vs. Geschichte, Gleichsetzung | `goetterfamilie.yaml` `pluto-olymp` |
+| Welche Erklärung stimmt? | `single-choice` mit plausiblen falschen Erklärungen | ab 1.2 |
+
+- Übungswörter sind andere als die Beispiele der Erklärung, wo es geht.
+- Jedes Wort einer Auswahl- oder Lückenaufgabe steht vorher auf der Seite (`woerter`).
+- Kein Bild zeigt die Lösung einer Übung derselben Seite: Übungen fragen nie ab, was im Stammbaum direkt neben dem
+  Namen steht (Attribut), sondern Bereiche, Situationen, griechische Namen oder die Reihenfolge der Sage.
+- Zuordnung und Reihenfolge melden nur „n von m richtig“ (Laufzeit): die `explanation` muss die ganze Lösung erklären.
+- Keine Datendatei, keine Komponente in Kapitel 1.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- **Stammbaum** `src/images/stammbaum-<n>.svg`, erzeugt von `.vibe/tools/stammbaum.py` (Stufe n = Seite n). Breite
+  640, Schrift ≥ 24, eigener heller Hintergrund. Jede Figur: Kreis mit Attribut-Symbol, darunter römischer Name.
+  Neue Figuren der Seite farbig (Rand und Name dunkelrot, #8b1e1e), ältere grau (#555). Legende unten links, unten
+  rechts frei (Lizenz-Badge). `source: eigene Zeichnung`, `licence: CC0-1.0`.
+  - Stufe 1 (1.1): Sāturnus ∞ Ops; Kinder Iuppiter (Blitz), Iūnō (Pfauenfeder), Neptūnus (Dreizack), Plūtō
+    (Kerberos, drei Hundeköpfe), Cerēs (Ähre), Vesta (Flamme).
+  - Stufe 2 (1.2): + Kinder des Iuppiter. Später: Helden-Zeile (1.3/1.4), Venus → Aenēās → Iūlus (1.5), Rhea Silvia
+    + Mārs → Rōmulus und Remus (1.6). Kapitel 2: Helden der griechischen Sagen.
+- **Sagen-Karte** `src/images/karte-<n>.svg` ab 1.3, schematisch, Hinweis „Sagen-Karte, nicht maßstäblich“; Wege in
+  zwei Farben und zwei Stricharten.
+- **Gemälde** (gemeinfrei, Wikimedia Commons, PD-Art): Barocci (1.5), Rubens (1.6); `source` = Commons-URL,
+  `licence: gemeinfrei`, Caption mit Künstler, Titel, Jahr, Museum.
+- `alt` sagt, was das Bild zeigt; `caption`, worauf man achten soll.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte `latein` (Strang antike-kultur).
+- Wiktionary (en) für die Längen der lateinischen Namen; bei Abweichung Lewis & Short (Trōia).
+- Antike Texte nur inhaltlich: Hesiod, Theogonie (Kronos verschlingt seine Kinder); Homer, Ilias 15 (Losteilung der
+  Welt), Ilias und Odyssee; Vergil, Aeneis; Livius, Ab urbe condita I 1–7.
+- Wikipedia (de): Olympische Götter, Kronos, Saturn (Mythologie), Vesta (Mythologie), Ceres, Trojanischer Krieg,
+  Troja, Odyssee, Aeneas, Romulus und Remus.
+- Fakten übernommen, keine Sätze.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Neuen Ordner `src/kapitel-2/` mit `chapter.yaml`; Kapitel in `chapters` von `src/app.yaml` eintragen.
+2. Pro Baustein eine oder zwei Seiten, `competencies: [<id>]` mit der Karten-id, Reihenfolge nach `requires`.
+3. Seitenaufbau wie unter „Content structure“; Muster aus „Exercise patterns“; Filme nur beschreiben, keine
+   Filmbilder.
+4. Stammbaum: in `.vibe/tools/stammbaum.py` eine neue Stufe anlegen, SVG erzeugen; Karte entsprechend.
+5. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`; Lernenden-Check und fachliche Prüfung; Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Aus #528 übernommen: kein Markdown in Übungsfeldern; rechte Seiten bei `matching` ≤ 35 Zeichen; ist eine falsche
+  Option „auch richtig“, sagt das `info` es sofort; Tabellen bei 360 px höchstens 2 Spalten; jedes Übungswort steht
+  vorher auf der Seite; kein Bild zeigt die Lösung; nur eindeutige Beispiele; jedes lateinische Wort hat in der App
+  eine Bedeutung; SVG-Schrift ≥ 24 bei 640 px, Legende unten links.
