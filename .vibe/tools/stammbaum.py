@@ -40,15 +40,14 @@ def dreizack():
 
 
 def kerberos():
+    """Drei Hundeköpfe im Profil mit langer Schnauze und Hängeohr."""
     teile = []
-    for dx, dy in ((-18, 6), (0, -8), (18, 6)):
+    for dx, dy in ((-15, 12), (0, -12), (15, 12)):
         teile.append(
-            f'<g transform="translate({dx} {dy})">'
-            '<polygon points="-9,-6 -6,-17 -1,-8" fill="#3a3a3a"/>'
-            '<polygon points="9,-6 6,-17 1,-8" fill="#3a3a3a"/>'
-            '<circle r="10" fill="#4a4a4a"/>'
-            '<ellipse cx="0" cy="6" rx="5" ry="4" fill="#4a4a4a"/>'
-            '<circle cx="-4" cy="-2" r="2" fill="#f2c230"/><circle cx="4" cy="-2" r="2" fill="#f2c230"/></g>')
+            f'<g transform="translate({dx} {dy}) scale(1.25)">'
+            '<path d="M-8,-8 Q0,-14 6,-8 L16,-3 Q18,2 14,4 L4,5 Q0,10 -6,8 Q-12,4 -10,-2 Z" fill="#4a4a4a"/>'
+            '<path d="M-6,-8 Q-12,-4 -10,6 Q-6,2 -3,-5 Z" fill="#2a2a2a"/>'
+            '<circle cx="3" cy="-5" r="1.8" fill="#f2c230"/><circle cx="16" cy="0" r="1.6" fill="#111"/></g>')
     return "".join(teile)
 
 
@@ -69,9 +68,10 @@ def flamme():
 
 
 def sichel():
-    return ('<path d="M-22,-18 A28,28 0 1,0 24,-4 A20,20 0 1,1 -22,-18 Z" fill="#9aa0a6" stroke="#4a4f55" '
-            'stroke-width="2"/><line x1="-6" y1="10" x2="-20" y2="32" stroke="#6b4a2a" stroke-width="6" '
-            'stroke-linecap="round"/>')
+    """Sichel: gebogene Klinge mit Holzgriff."""
+    return ('<path d="M-4,18 C-30,4 -26,-30 6,-30 C24,-30 30,-16 28,-10 C20,-22 -12,-24 -12,-2 C-12,8 -8,14 -4,18 Z" '
+            'fill="#b8bec4" stroke="#4a4f55" stroke-width="2"/>'
+            '<line x1="-4" y1="16" x2="8" y2="34" stroke="#6b4a2a" stroke-width="7" stroke-linecap="round"/>')
 
 
 def stein_im_tuch():
@@ -90,7 +90,7 @@ def figur(x, y, name, symbol, farbe):
     """Kreis mit Attribut-Symbol, darunter der römische Name."""
     return (f'<g><circle cx="{x}" cy="{y}" r="{R}" fill="#ffffff" stroke="{farbe}" stroke-width="4"/>'
             f'<g transform="translate({x} {y})">{SYMBOLE[symbol]()}</g>'
-            f'<text x="{x}" y="{y + R + 32}" text-anchor="middle" font-size="26" font-weight="bold" '
+            f'<text x="{x}" y="{y + R + 34}" text-anchor="middle" font-size="30" font-weight="bold" '
             f'fill="{farbe}">{name}</text></g>')
 
 
@@ -101,33 +101,31 @@ def linie(x1, y1, x2, y2):
 # --- Stufen: jede Stufe ist eine eigene Datei; spätere Stufen bauen die früheren nach ---
 
 def stufe_1():
-    """Seite 1.1: Sāturnus und Ops mit ihren sechs Kindern."""
+    """Seite 1.1: Saturn und Ops mit ihren sechs Kindern, nach dem Alter (Hesiod): Vesta älteste, Jupiter jüngster."""
     teile = []
-    # Eltern
     teile.append(linie(200, 70, 440, 70))
-    teile.append(linie(320, 70, 320, 175))
-    teile.append(figur(200, 70, "Sāturnus", "sichel", ALT))
-    teile.append(figur(440, 70, "Ops", "stein", ALT))
-    # Kinder in zwei Reihen, verbunden über eine Linie am linken Rand
+    teile.append(linie(320, 70, 320, 180))
+    teile.append(figur(200, 70, "Saturn", "sichel", NEU))
+    teile.append(figur(440, 70, "Ops", "stein", NEU))
     xs = (107, 320, 533)
-    teile.append(linie(24, 175, 533, 175))
-    teile.append(linie(24, 175, 24, 365))
-    teile.append(linie(24, 365, 533, 365))
+    teile.append(linie(24, 180, 533, 180))
+    teile.append(linie(24, 180, 24, 380))
+    teile.append(linie(24, 380, 533, 380))
     for x in xs:
-        teile.append(linie(x, 175, x, 205))
-        teile.append(linie(x, 365, x, 395))
-    reihe_1 = (("Iuppiter", "blitz"), ("Iūnō", "pfauenfeder"), ("Neptūnus", "dreizack"))
-    reihe_2 = (("Plūtō", "kerberos"), ("Cerēs", "aehre"), ("Vesta", "flamme"))
+        teile.append(linie(x, 180, x, 210))
+        teile.append(linie(x, 380, x, 410))
+    reihe_1 = (("Vesta", "flamme"), ("Ceres", "aehre"), ("Juno", "pfauenfeder"))
+    reihe_2 = (("Pluto", "kerberos"), ("Neptun", "dreizack"), ("Jupiter", "blitz"))
     for x, (name, symbol) in zip(xs, reihe_1):
-        teile.append(figur(x, 245, name, symbol, NEU))
+        teile.append(figur(x, 250, name, symbol, NEU))
     for x, (name, symbol) in zip(xs, reihe_2):
-        teile.append(figur(x, 435, name, symbol, NEU))
-    hoehe = 620
-    legende = (f'<text x="16" y="{hoehe - 52}" font-size="24" fill="#333">Linien: Eltern und Kinder</text>'
-               f'<text x="16" y="{hoehe - 20}" font-size="24" fill="{NEU}">dunkelrot: neu auf dieser Seite</text>')
+        teile.append(figur(x, 450, name, symbol, NEU))
+    hoehe = 650
+    legende = (f'<text x="16" y="{hoehe - 56}" font-size="26" fill="#333">Linien: Eltern und Kinder</text>'
+               f'<text x="16" y="{hoehe - 20}" font-size="26" fill="{NEU}">dunkelrot: neu auf dieser Seite</text>')
     return hoehe, "".join(teile) + legende, (
-        "Stammbaum: Sāturnus und Ops, darunter ihre sechs Kinder Iuppiter, Iūnō, Neptūnus, Plūtō, Cerēs und Vesta, "
-        "jedes mit seinem Attribut")
+        "Stammbaum: Saturn und Ops, darunter ihre sechs Kinder vom ältesten zum jüngsten: Vesta, Ceres, Juno, Pluto, "
+        "Neptun und Jupiter, jedes mit seinem Attribut")
 
 
 STUFEN = {1: stufe_1}

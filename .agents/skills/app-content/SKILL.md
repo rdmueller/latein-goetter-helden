@@ -55,9 +55,15 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
 ## Terminology
 
 - Anrede: du. Kurze Sätze für Klasse 6/7.
-- **Römische Namen** lateinisch mit Makrons: Iuppiter (Gen. Iovis), Iūnō, Neptūnus, Plūtō, Cerēs, Vesta, Sāturnus,
-  Ops, Minerva, Mārs, Apollō, Diāna, Mercurius, Vulcānus, Venus, Bacchus (auch Līber, nur nennen), Iānus, Aenēās,
-  Anchīsēs, Iūlus, Rōmulus, Remus, Amūlius, Faustulus, Tiberis, lupa, Palātium, Latium, Alba Longa, Carthāgō, Dīdō.
+- **Römische Namen im deutschen Text, in Tabellen, Optionen, Zuordnungen und Bildern in deutscher Form:** Saturn,
+  Ops, Jupiter, Juno, Neptun, Pluto, Ceres, Vesta, Minerva, Mars, Apollo, Diana, Merkur, Vulcanus, Venus, Bacchus
+  (auch Liber, nur nennen), Janus, Aeneas, Anchises, Julus, Romulus, Remus. Grund: „Iuppiter“ wird in der Sans-Schrift
+  als „luppiter“ gelesen (Lernenden-Check #540).
+- **Lateinische Form mit Makrons nur, wo ausdrücklich Latein gezeigt wird:** im `vocabulary`-Block und in Aufgaben,
+  die den lateinischen Namen abfragen: Iuppiter, Iūnō, Neptūnus, Plūtō, Cerēs, Vesta, Sāturnus, Ops, Mārs, Apollō,
+  Diāna, Mercurius, Vulcānus, Venus, Bacchus, Iānus, Aenēās, Anchīsēs, Iūlus, Rōmulus, Remus. Bei I- am Anfang
+  (Iuppiter, Iūnō, Iūlus) dort einmal sagen, dass das I wie J klingt. Schreibaufgaben akzeptieren auch die deutsche
+  Form (`accepted`).
 - **Griechische Namen** in deutscher Schreibung ohne Makrons: Zeus, Hera, Poseidon, Hades, Demeter, Hestia, Kronos,
   Rhea, Athene, Ares, Apollon, Artemis, Hermes, Hephaistos, Aphrodite, Dionysos, Achill, Hektor, Odysseus, Helena,
   Paris.
@@ -70,17 +76,19 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
 - Begriffe: Attribut (Kennzeichen, das eine Figur auf Bildern trägt), Sage, Mythos, Stammbaum, Olymp, Unterwelt.
 - Aussprache restituiert: c = k (Cerēs „Kéres“), v = w (Vesta „Westa“), ae = „ai“, i vor Vokal = j (Iūnō „Juno“).
 - Übungsfelder (Frage, Option, info, explanation, Paare, cue) ohne Markdown, keine Sternchen.
+- „Gottheit“, wenn Götter und Göttinnen gemeint sind. „Längenstriche“ statt „Makrons“ in Aufgabentexten.
+- Nie „X ist der griechische Y“, sondern „Y heißt bei den Römern X“.
 
 ## Exercise patterns
 
 | Muster | Form | Beispiel |
 |---|---|---|
 | Einstieg aus dem Alltag | `single-choice` vor der Erklärung, Antwort aus Alltagswissen ableitbar | `goetterfamilie.yaml` `einstieg-gewitter` |
-| Bereich zuordnen | `matching` Gott ↔ Bereich, rechte Seite ≤ 35 Zeichen | `goetterfamilie.yaml` `bereiche-zuordnen` |
+| Attribut → Bereich | `matching` Attribut ↔ Bereich (verbindet Bild und Tabelle), rechte Seite ≤ 35 Zeichen | `goetterfamilie.yaml` `attribut-bereich` |
 | Situation → Gott | `single-choice`: ein Mensch bittet um etwas; falsche Optionen sind echte Verwechslungen | `goetterfamilie.yaml` `ernte-bitten` |
 | Römischen Namen schreiben | `language-task` `to-target`, `languages: { source: de, target: la }`, `form: { accents: ok, case: ok }`, Aufgabentext „Makrons musst du nicht schreiben.“ | `goetterfamilie.yaml` `roemische-namen` |
 | Sage ordnen | `ordering` der Stationen (4–6 Einträge) | `goetterfamilie.yaml` `sage-ordnen` |
-| Stimmt das? | `true-false` mit Grund in `explanation`; v. a. Mythos vs. Geschichte, Gleichsetzung | `goetterfamilie.yaml` `pluto-olymp` |
+| Stimmt das? | `true-false` mit `hint` (sonst kein Grund bei falscher Antwort) und Grund in `explanation`; v. a. Mythos vs. Geschichte, Gleichsetzung | `goetterfamilie.yaml` `eigene-goetter` |
 | Welche Erklärung stimmt? | `single-choice` mit plausiblen falschen Erklärungen | ab 1.2 |
 
 - Übungswörter sind andere als die Beispiele der Erklärung, wo es geht.
@@ -88,18 +96,21 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
 - Kein Bild zeigt die Lösung einer Übung derselben Seite: Übungen fragen nie ab, was im Stammbaum direkt neben dem
   Namen steht (Attribut), sondern Bereiche, Situationen, griechische Namen oder die Reihenfolge der Sage.
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (Laufzeit): die `explanation` muss die ganze Lösung erklären.
+- Die Laufzeit mischt Optionen nicht: die richtige Option wechselt die Position.
+- Schreibaufgaben: zu jedem Item `mistakes` für die typischen Verwechslungen und für den griechischen Namen.
+- Eine Übung darf nicht vom Bild widerlegt werden (ein Bild, das alle Figuren gleich zeigt, legt nahe, dass alle gleich wohnen).
 - Keine Datendatei, keine Komponente in Kapitel 1.
 
 ## Figures
 
 - **Stammbaum** `src/images/stammbaum-<n>.svg`, erzeugt von `.vibe/tools/stammbaum.py` (Stufe n = Seite n). Breite
-  640, Schrift ≥ 24, eigener heller Hintergrund. Jede Figur: Kreis mit Attribut-Symbol, darunter römischer Name.
+  640, Schrift ≥ 24, eigener heller Hintergrund. Jede Figur: Kreis mit Attribut-Symbol, darunter der deutsche Name (Jupiter, nicht Iuppiter). Geschwister nach dem Alter (links oben die älteste). Die Attribute nennt ein Textblock direkt nach dem Bild.
   Neue Figuren der Seite farbig (Rand und Name dunkelrot, #8b1e1e), ältere grau (#555). Legende unten links, unten
   rechts frei (Lizenz-Badge). `source: eigene Zeichnung`, `licence: CC0-1.0`.
-  - Stufe 1 (1.1): Sāturnus ∞ Ops; Kinder Iuppiter (Blitz), Iūnō (Pfauenfeder), Neptūnus (Dreizack), Plūtō
-    (Kerberos, drei Hundeköpfe), Cerēs (Ähre), Vesta (Flamme).
-  - Stufe 2 (1.2): + Kinder des Iuppiter. Später: Helden-Zeile (1.3/1.4), Venus → Aenēās → Iūlus (1.5), Rhea Silvia
-    + Mārs → Rōmulus und Remus (1.6). Kapitel 2: Helden der griechischen Sagen.
+  - Stufe 1 (1.1): Saturn (Sichel) und Ops (Stein in Tüchern); Kinder Vesta (Flamme), Ceres (Ähre), Juno
+    (Pfauenfeder), Pluto (Kerberos), Neptun (Dreizack), Jupiter (Blitz); alle dunkelrot, weil neu.
+  - Stufe 2 (1.2): + Kinder des Iuppiter. Später: Helden-Zeile (1.3/1.4), Venus → Aeneas → Julus (1.5), Rhea Silvia
+    + Mars → Romulus und Remus (1.6). Kapitel 2: Helden der griechischen Sagen.
 - **Sagen-Karte** `src/images/karte-<n>.svg` ab 1.3, schematisch, Hinweis „Sagen-Karte, nicht maßstäblich“; Wege in
   zwei Farben und zwei Stricharten.
 - **Gemälde** (gemeinfrei, Wikimedia Commons, PD-Art): Barocci (1.5), Rubens (1.6); `source` = Commons-URL,
@@ -131,3 +142,6 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
   Option „auch richtig“, sagt das `info` es sofort; Tabellen bei 360 px höchstens 2 Spalten; jedes Übungswort steht
   vorher auf der Seite; kein Bild zeigt die Lösung; nur eindeutige Beispiele; jedes lateinische Wort hat in der App
   eine Bedeutung; SVG-Schrift ≥ 24 bei 640 px, Legende unten links.
+- Aus #540 und der Musterseite: deutsche Namensformen im Text; richtige Option nicht immer an derselben Stelle;
+  Aussprachehinweise nicht in `note` des Vokabelblocks (verrät beim Abdecken das Wort), sondern als Text davor;
+  `true-false` braucht `hint`; Seitentext höchstens 350 Wörter in Aufgaben (Erklärungen kurz halten).
