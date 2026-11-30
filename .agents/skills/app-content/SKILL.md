@@ -22,8 +22,8 @@ Kapitel 1 `kapitel-1` „Vom Olymp nach Troja und Rom“ (Stufe 5-6):
 
 | Seite (Datei) | Baustein | Ich kann … |
 |---|---|---|
-| `kapitel-1/goetterfamilie.yaml` | `roemische-goetter` | die wichtigsten griechischen und römischen Götter mit ihren Aufgaben und Kennzeichen nennen (Teil 1: Sāturnus und seine Kinder) |
-| `kapitel-1/goetter-griechisch-roemisch.yaml` | `roemische-goetter` | dito (Teil 2: Kinder des Iuppiter, Unterschiede der Kulte) |
+| `kapitel-1/goetterfamilie.yaml` | `roemische-goetter` | die wichtigsten griechischen und römischen Götter mit ihren Aufgaben und Kennzeichen nennen (Teil 1: Saturn und seine Kinder) |
+| `kapitel-1/goetter-griechisch-roemisch.yaml` | `roemische-goetter` | dito (Teil 2: Kinder des Jupiter, Unterschiede der Kulte) |
 | `kapitel-1/troja.yaml` | `trojanischer-krieg` | die Sage vom Trojanischen Krieg … wiedergeben (Teil 1: Krieg) |
 | `kapitel-1/odysseus.yaml` | `trojanischer-krieg` | dito (Teil 2: Irrfahrten des Odysseus) |
 | `kapitel-1/aeneas.yaml` | `gruendungsmythos` | die Sage von Aeneas … erzählen (Teil 1: Aenēās) |
@@ -109,7 +109,7 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
   rechts frei (Lizenz-Badge). `source: eigene Zeichnung`, `licence: CC0-1.0`.
   - Stufe 1 (1.1): Saturn (Sichel) und Ops (Stein in Tüchern); Kinder Vesta (Flamme), Ceres (Ähre), Juno
     (Pfauenfeder), Pluto (Kerberos), Neptun (Dreizack), Jupiter (Blitz); alle dunkelrot, weil neu.
-  - Stufe 2 (1.2): + Kinder des Iuppiter. Später: Helden-Zeile (1.3/1.4), Venus → Aeneas → Julus (1.5), Rhea Silvia
+  - Stufe 2 (1.2): + Kinder des Jupiter. Später: Helden-Zeile (1.3/1.4), Venus → Aeneas → Julus (1.5), Rhea Silvia
     + Mars → Romulus und Remus (1.6). Kapitel 2: Helden der griechischen Sagen.
 - **Sagen-Karte** `src/images/karte-<n>.svg` ab 1.3, schematisch, Hinweis „Sagen-Karte, nicht maßstäblich“; Wege in
   zwei Farben und zwei Stricharten.
