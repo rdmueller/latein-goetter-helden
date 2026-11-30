@@ -1,0 +1,218 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Götterfamilie auf dem Olymp
+description: "Sāturnus und seine sechs Kinder: wer wofür zuständig ist und woran man sie auf Bildern erkennt."
+competencies: [roemische-goetter]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Reise beginnt auf dem Olymp
+    blocks:
+      - type: text
+        text: >-
+          Auf dieser Seite lernst du die erste Götterfamilie kennen: Sāturnus und seine sechs Kinder. Danach kannst du
+          sagen, wer wofür zuständig ist, und die römischen und griechischen Namen einander zuordnen. Unsere Reise
+          beginnt ganz oben, auf dem Olymp.
+      - type: single-choice
+        id: einstieg-gewitter
+        text: Es blitzt und donnert. Die Römer glaubten, ein Gott macht das. Was für ein Gott könnte das sein?
+        options:
+          - text: Der Gott, der über den Himmel herrscht
+            correct: true
+            info: Blitz und Donner kommen vom Himmel. Darum schrieben die Römer sie dem Herrscher des Himmels zu.
+          - text: Die Göttin, die das Feuer im Herd hütet
+            correct: false
+            info: Sie schützt das Feuer im Haus. Ein Gewitter kommt aber vom Himmel, nicht aus dem Herd.
+          - text: Der Gott, der unter der Erde herrscht
+            correct: false
+            info: Unter der Erde gibt es kein Gewitter. Blitze zucken am Himmel.
+        explanation: >-
+          Griechen und Römer erklärten sich vieles in der Natur mit Göttern. Für Himmel und Wetter war Iuppiter
+          zuständig. Sein Kennzeichen ist der Blitz.
+  - type: section
+    id: erklaerung
+    title: Sāturnus und seine Kinder
+    blocks:
+      - type: text
+        text: >-
+          Griechen und Römer glaubten an viele Götter. Die wichtigsten wohnten nach ihrem Glauben auf dem Olymp,
+          dem höchsten Berg Griechenlands. Wie Menschen hatten sie Eltern, Geschwister und Streit. Die Geschichten
+          über sie nennen wir Mythen oder Sagen. Die Römer übernahmen viele Mythen von den Griechen und gaben den
+          Göttern ihre eigenen Namen.
+      - type: figure
+        image: images/stammbaum-1.svg
+        alt: >-
+          Stammbaum. Oben Sāturnus mit einer Sichel und Ops mit einem Stein in Tüchern. Darunter ihre sechs Kinder,
+          jedes in einem Kreis mit seinem Kennzeichen: Iuppiter mit einem Blitz, Iūnō mit einer Pfauenfeder, Neptūnus
+          mit einem Dreizack, Plūtō mit dem dreiköpfigen Hund Kerberos, Cerēs mit einer Ähre und Vesta mit einer
+          Flamme.
+        caption: >-
+          Der Stammbaum wächst auf jeder Seite. Jede Figur trägt ihr Attribut: ein Kennzeichen, an dem du sie auf
+          Bildern erkennst.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Der Mythos erzählt: Sāturnus herrschte über die Welt. Eine Weissagung warnte ihn, eines seiner Kinder werde
+          ihn stürzen. Darum verschluckte er jedes Kind gleich nach der Geburt. Seine Frau Ops rettete das jüngste,
+          Iuppiter. Sie wickelte einen Stein in Tücher und gab ihn Sāturnus. Der merkte nichts und verschluckte den
+          Stein.
+      - type: text
+        text: >-
+          Iuppiter wuchs heimlich auf der Insel Kreta auf. Als er groß war, musste Sāturnus die Geschwister wieder
+          ausspucken. Gemeinsam besiegten sie ihren Vater. Dann losten die drei Brüder die Welt aus: Iuppiter bekam
+          den Himmel, Neptūnus das Meer und Plūtō die Unterwelt.
+      - type: table
+        caption: Wer ist wofür zuständig? In Klammern steht der griechische Name.
+        header: [Gott, Bereich]
+        rows:
+          - [Iuppiter (Zeus), "König der Götter: Himmel und Wetter"]
+          - [Iūnō (Hera), "Königin der Götter: Ehe und Frauen"]
+          - [Neptūnus (Poseidon), Meer]
+          - [Plūtō (Hades), "Unterwelt, das Reich der Toten"]
+          - [Cerēs (Demeter), Getreide und Ernte]
+          - [Vesta (Hestia), "Feuer im Herd, Haus und Familie"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Plūtō wohnt nicht auf dem Olymp, sondern in seinem Reich unter der Erde. Darum zählt man ihn meist
+              nicht zu den zwölf olympischen Göttern. Nach Cerēs heißen übrigens die Cerealien, also Getreideflocken.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Die Götterfamilie
+        languages: { source: de, target: la }
+        entries:
+          - target: Sāturnus
+            source: Vater der Götter
+            gender: m
+            note: "sprich: Saturnus, betont auf tur"
+          - target: Ops
+            source: Mutter der Götter
+            gender: f
+          - target: Iuppiter
+            forms: [Iovis]
+            source: König der Götter
+            gender: m
+            note: "sprich: Juppiter, betont auf Ju"
+          - target: Iūnō
+            source: Königin der Götter
+            gender: f
+            note: "sprich: Juno"
+          - target: Neptūnus
+            source: Gott des Meeres
+            gender: m
+            note: "betont auf tu"
+          - target: Plūtō
+            source: Gott der Unterwelt
+            gender: m
+          - target: Cerēs
+            source: Göttin des Getreides
+            gender: f
+            note: "sprich: Keres, mit K"
+          - target: Vesta
+            source: Göttin des Herdfeuers
+            gender: f
+            note: "sprich: Westa, mit W"
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: pluto-olymp
+        text: Plūtō wohnt mit seinen Geschwistern auf dem Olymp.
+        answer: false
+        explanation: >-
+          Plūtō herrscht über die Unterwelt, das Reich der Toten, und wohnt auch dort. Auf dem Olymp wohnen seine
+          Geschwister.
+      - type: matching
+        id: bereiche-zuordnen
+        text: Ordne jedem Gott seinen Bereich zu.
+        pairs:
+          - left: Iuppiter
+            right: Himmel und Wetter
+          - left: Iūnō
+            right: Ehe und Frauen
+          - left: Neptūnus
+            right: Meer
+          - left: Plūtō
+            right: Unterwelt
+          - left: Cerēs
+            right: Getreide und Ernte
+          - left: Vesta
+            right: Feuer im Herd
+        explanation: >-
+          Iuppiter herrscht über Himmel und Wetter, Iūnō schützt Ehe und Frauen. Neptūnus bekam das Meer, Plūtō die
+          Unterwelt. Cerēs sorgt für Getreide und Ernte, Vesta hütet das Feuer im Herd.
+      - type: single-choice
+        id: ernte-bitten
+        text: Eine römische Bäuerin betet um eine gute Ernte. An wen wendet sie sich?
+        options:
+          - text: Cerēs
+            correct: true
+            info: Cerēs ist die Göttin des Getreides und der Ernte.
+          - text: Vesta
+            correct: false
+            info: Vesta hütet das Feuer im Herd und schützt Haus und Familie. Für die Felder ist ihre Schwester da.
+          - text: Iūnō
+            correct: false
+            info: Iūnō schützt die Ehe und die Frauen. Um die Ernte kümmert sie sich nicht.
+          - text: Neptūnus
+            correct: false
+            info: Neptūnus herrscht über das Meer. Die Bäuerin braucht Hilfe für ihre Felder.
+        explanation: Wer um eine gute Ernte bat, wandte sich an Cerēs, die Göttin des Getreides.
+      - type: language-task
+        id: roemische-namen
+        task: >-
+          Die Griechen nannten diese Götter anders als die Römer. Schreibe den römischen Namen. Die Striche über den
+          Vokalen (Makrons) musst du nicht schreiben.
+        languages: { source: de, target: la }
+        direction: to-target
+        form: { accents: ok, case: ok }
+        items:
+          - source: Poseidon
+            target: Neptūnus
+            mistakes:
+              - answer: Plūtō
+                message: Plūtō ist sein Bruder und herrscht über die Unterwelt. Gesucht ist der Gott des Meeres.
+          - source: Hera
+            target: (Iūnō|Jūnō)
+            mistakes:
+              - answer: Vesta
+                message: Vesta ist die griechische Hestia. Gesucht ist die Königin der Götter.
+          - source: Demeter
+            target: Cerēs
+            mistakes:
+              - answer: Vesta
+                message: Vesta hütet das Herdfeuer. Gesucht ist die Göttin des Getreides.
+          - source: Hades
+            target: Plūtō
+            mistakes:
+              - answer: Neptūnus
+                message: Neptūnus ist der griechische Poseidon. Gesucht ist der Herr der Unterwelt.
+        explanation: Poseidon heißt bei den Römern Neptūnus, Hera heißt Iūnō, Demeter heißt Cerēs und Hades heißt Plūtō.
+      - type: ordering
+        id: sage-ordnen
+        text: Bringe die Sage in die richtige Reihenfolge.
+        items:
+          - Eine Weissagung warnt Sāturnus vor seinen Kindern.
+          - Sāturnus verschluckt seine Kinder.
+          - Ops gibt Sāturnus einen Stein statt Iuppiter.
+          - Iuppiter wächst heimlich auf Kreta auf.
+          - Sāturnus muss die Geschwister ausspucken.
+          - Die drei Brüder losen die Welt aus.
+        explanation: >-
+          Aus Angst vor der Weissagung verschluckt Sāturnus seine Kinder. Ops rettet Iuppiter mit dem Stein. Iuppiter
+          wächst auf Kreta auf und befreit seine Geschwister. Nach dem Sieg über den Vater losen die Brüder die Welt
+          aus.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Die sechs Geschwister kennst du jetzt. Auf der nächsten Seite bekommt Iuppiter Kinder. Und du erfährst, wo
+          Römer und Griechen ihre Götter verschieden verehrten.

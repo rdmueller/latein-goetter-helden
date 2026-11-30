@@ -37,6 +37,7 @@ Lernende im 1. und 2. Lateinjahr lernen die wichtigsten griechischen und römisc
 - Keine erfundenen Kinder; die „Geschichte“ ist die Reise selbst: jede Seite endet an der nächsten Station (guess).
 - Nur Deutsch (guess). Römische Namen lateinisch mit Makrons, griechische Namen in deutscher Schreibung ohne Makrons (Creator).
 - Bilder: vor allem selbst gezeichnete SVGs; dazu höchstens 2 gemeinfreie Gemälde von Wikimedia Commons (PD-Art), Nachweis im Bild (guess). Keine Fotos von 3D-Objekten mit unklarer Lizenz.
+- Kein `scope`: keine `open-task`, kein Material des Creators (structure.md).
 - Übungen: nur von der App geprüfte Aufgaben; Schreibaufgaben mit `accents: ok`, der Aufgabentext sagt, dass Makrons nicht nötig sind.
 
 ## Notes
@@ -239,20 +240,20 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] (skipped: doppelt eingetragen, schon erledigt) Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] (skipped: doppelt eingetragen, schon erledigt) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite 1.1 Götterfamilie (kapitel-1/goetterfamilie): Einstieg, Stammbaum-SVG Stufe 1, Erzählung, Wörter für die Übungen, mindestens 4 Übungen mit Rückmeldung
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

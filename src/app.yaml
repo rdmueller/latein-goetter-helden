@@ -1,10 +1,7 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: latein/antike-kultur
+title: Götter und Helden
+intro: Lerne die Götter der Griechen und Römer kennen und folge den Sagen vom Olymp über Troja bis zur Gründung Roms. Ein Stammbaum wächst dabei mit.
 languages: [de]
-chapters: [thema]
+chapters: [kapitel-1]

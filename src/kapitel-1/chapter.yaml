@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Olymp nach Troja und Rom
+summary: Die Götterfamilie, der Trojanische Krieg, die Irrfahrten des Odysseus und die Sagen von Aenēās, Rōmulus und Remus.
+pages: [goetterfamilie]
