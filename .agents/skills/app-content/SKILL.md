@@ -32,7 +32,16 @@ Kapitel 1 `kapitel-1` „Vom Olymp nach Troja und Rom“ (Stufe 5-6):
 Kapitel 2 `kapitel-2` „Sagen, Kult und Bilder“ (7-8, späteres Inkrement): `griechische-sagen`, `religion-und-kult`,
 `rezeption-in-kunst-und-film`. Keine Wiederholungsseite: alle `requires` liegen in der App.
 
-Exercise ids: kurz, sprechend, pro Seite eindeutig (z. B. `einstieg-blitz`, `bereiche-zuordnen`).
+Übungen je Seite (ids):
+
+- `goetterfamilie`: `einstieg-gewitter`, `eigene-goetter`, `attribut-bereich`, `ernte-bitten`, `roemische-namen`, `sage-ordnen`
+- `goetter-griechisch-roemisch`: `einstieg-planeten`, `mars-wichtig`, `wer-hilft-wem`, `griechisch-latein`, `warum-mars`
+- `troja`: `einstieg-streit`, `krieg-bewiesen`, `namen-latein`, `warum-pferd`, `troja-ordnen`
+- `odysseus`: `einstieg-heimreise`, `odysseus-trojaner`, `station-gefahr`, `warum-niemand`, `odyssee-ordnen`
+- `aeneas`: `einstieg-weg`, `aeneas-rom`, `helfer-und-gegner`, `warum-weiter`, `woerter-aeneas`
+- `romulus-und-remus`: `einstieg-jahre` (number), `rom-ordnen`, `datum-bewiesen`, `wer-war-wer`, `warum-goetter`; danach Section `rueckblick`
+
+Exercise ids: kurz, sprechend, pro Seite eindeutig.
 
 ## Content structure
 
@@ -89,7 +98,10 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
 | Römischen Namen schreiben | `language-task` `to-target`, `languages: { source: de, target: la }`, `form: { accents: ok, case: ok }`, Aufgabentext „Makrons musst du nicht schreiben.“ | `goetterfamilie.yaml` `roemische-namen` |
 | Sage ordnen | `ordering` der Stationen (4–6 Einträge) | `goetterfamilie.yaml` `sage-ordnen` |
 | Stimmt das? | `true-false` mit `hint` (sonst kein Grund bei falscher Antwort) und Grund in `explanation`; v. a. Mythos vs. Geschichte, Gleichsetzung | `goetterfamilie.yaml` `eigene-goetter` |
-| Welche Erklärung stimmt? | `single-choice` mit plausiblen falschen Erklärungen | ab 1.2 |
+| Welche Erklärung stimmt? | `single-choice` mit plausiblen falschen Erklärungen | `troja.yaml` `warum-pferd` |
+| Wer tat was? | `matching` Person ↔ Tat (rechts ≤ 35 Zeichen) | `aeneas.yaml` `helfer-und-gegner` |
+| Lateinische Wörter | `language-task` Deutsch → Latein für Grundwörter (pater, fīlius, rēgīna, nāvis, equus) | `aeneas.yaml` `woerter-aeneas` |
+| Jahre rechnen | `number` mit `tolerance`, `mistakes` und `hint` (kein Jahr 0) | `romulus-und-remus.yaml` `einstieg-jahre` |
 
 - Übungswörter sind andere als die Beispiele der Erklärung, wo es geht.
 - Jedes Wort einer Auswahl- oder Lückenaufgabe steht vorher auf der Seite (`woerter`).
@@ -111,10 +123,18 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
     (Pfauenfeder), Pluto (Kerberos), Neptun (Dreizack), Jupiter (Blitz); alle dunkelrot, weil neu.
   - Stufe 2 (1.2): + Kinder des Jupiter. Später: Helden-Zeile (1.3/1.4), Venus → Aeneas → Julus (1.5), Rhea Silvia
     + Mars → Romulus und Remus (1.6). Kapitel 2: Helden der griechischen Sagen.
-- **Sagen-Karte** `src/images/karte-<n>.svg` ab 1.3, schematisch, Hinweis „Sagen-Karte, nicht maßstäblich“; Wege in
-  zwei Farben und zwei Stricharten.
-- **Gemälde** (gemeinfrei, Wikimedia Commons, PD-Art): Barocci (1.5), Rubens (1.6); `source` = Commons-URL,
-  `licence: gemeinfrei`, Caption mit Künstler, Titel, Jahr, Museum.
+- **Helden-Tafel** `src/images/helden.svg` (1.3): Griechen | Trojaner, Helena von Sparta nach Troja; aus
+  `.vibe/tools/stammbaum.py`. Darum fragt 1.3 nicht ab, wer auf welcher Seite kämpfte (erst 1.4).
+- **Sagen-Karte** `src/images/karte-<n>.svg` aus `.vibe/tools/karte.py`, schematisch, Hinweis „Sagen-Karte, nicht
+  maßstäblich“; Wege ohne Nummern und Stationsnamen. Stufe 1 (1.3) Olymp, Sparta, Troja, Fahrt der Griechen;
+  2 (1.4) + Ithaka, Odysseus blau gestrichelt; 3 (1.5) + Kreta, Karthago, Latium, Aeneas rot (noch kein Rom!);
+  4 (1.6) + Rom. Weil die Karte den Weg des Aeneas zeigt, fragt 1.5 die Reiseroute nicht ab.
+- **Gemälde** (gemeinfrei, Wikimedia Commons, PD-Art, auf 720 px verkleinert): `barocci-aeneas.jpg` (Federico
+  Barocci, Aeneas’ Flucht aus Troja, 1598, Galleria Borghese) auf 1.5; `rubens-romulus-remus.jpg` (Peter Paul
+  Rubens, Romulus und Remus, um 1615, Kapitolinische Museen) auf 1.6. `source` = Commons-Seite, `licence:
+  gemeinfrei`. Übungen fragen nicht ab, was die Gemälde zeigen (Aeneas trägt den Vater; die Wölfin).
+  Stammbaum-Stufe 3 (1.5): Venus und Anchises → Aeneas → Julus → Könige von Alba Longa; Stufe 4 (1.6): dazu Rhea
+  Silvia und Mars → Romulus und Remus.
 - `alt` sagt, was das Bild zeigt; `caption`, worauf man achten soll.
 
 ## Sources
