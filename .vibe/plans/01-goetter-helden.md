@@ -267,7 +267,7 @@ page, which a link. -->
 - [x] Seite 1.3 Troja: Bildleiste, Kasten Sage oder Geschichte, Stammbaum Helden-Zeile, Sagen-Karte Stufe 1, Übungen
 - [x] Seite 1.4 Odysseus: Sagen-Karte mit Weg des Odysseus, Stationen, Übungen
 - [x] Seite 1.5 Aenēās: Gemälde Barocci mit Nachweis, Karte mit Weg des Aenēās, Stammbaum Venus bis Iūlus, Übungen
-- [ ] Seite 1.6 Rōmulus und Remus: Gemälde Rubens mit Nachweis, Stammbaum fertig, Merke 753, Übungen, Rückblick Kapitel 1
+- [x] Seite 1.6 Rōmulus und Remus: Gemälde Rubens mit Nachweis, Stammbaum fertig, Merke 753, Übungen, Rückblick Kapitel 1
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
