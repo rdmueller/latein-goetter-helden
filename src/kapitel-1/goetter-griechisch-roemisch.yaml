@@ -1,0 +1,198 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Griechisch und römisch
+description: "Die Kinder des Jupiter, ihre Attribute und was die Römer anders machten als die Griechen."
+competencies: [roemische-goetter]
+blocks:
+  - type: section
+    id: einstieg
+    title: Jupiter bekommt Kinder
+    blocks:
+      - type: text
+        text: >-
+          Saturn und seine sechs Kinder kennst du schon. Auf dieser Seite lernst du die Kinder des Jupiter kennen.
+          Danach weißt du, wofür sie zuständig sind und warum man römische und griechische Götter nicht einfach
+          gleichsetzen darf.
+      - type: single-choice
+        id: einstieg-planeten
+        text: Vier Planeten heißen Merkur, Venus, Mars und Jupiter. Wonach sind sie wohl benannt?
+        options:
+          - text: Nach berühmten Forschern
+            correct: false
+            info: Manche Monde und Krater tragen Namen von Forschern. Diese vier Planeten aber nicht.
+          - text: Nach griechischen Städten
+            correct: false
+            info: Eine Stadt namens Mars oder Venus gab es in Griechenland nicht.
+          - text: Nach römischen Göttern
+            correct: true
+            info: Jupiter kennst du schon. Merkur, Venus und Mars sind seine Kinder.
+        explanation: Die Planeten tragen bis heute die Namen römischer Götter.
+  - type: section
+    id: erklaerung
+    title: Die Kinder des Jupiter
+    blocks:
+      - type: figure
+        image: images/stammbaum-2.svg
+        alt: >-
+          Stammbaum. Oben klein und grau die sechs Geschwister von Vesta bis Jupiter. Von Jupiter führt eine Linie zu
+          acht Kindern: Minerva mit einer Eule, Mars mit Helm und Speer, Vulcanus mit Hammer und Amboss, Apollo mit
+          einer Leier, Diana mit Pfeil und Bogen, Merkur mit einem Flügelhut, Venus mit einer Muschel und Bacchus mit
+          Weintrauben.
+        caption: >-
+          Der Stammbaum wächst: Grau sind die Götter von der letzten Seite, dunkelrot die Kinder des Jupiter. Ihre
+          Mütter sind verschieden.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Die Attribute: Minerva hat eine Eule, Mars Helm und Speer, Vulcanus Hammer und Amboss. Apollo spielt die
+          Leier, Diana jagt mit Pfeil und Bogen. Merkur trägt einen Hut mit Flügeln, Venus eine Muschel, Bacchus
+          Weintrauben.
+      - type: text
+        text: >-
+          Die Mythen erzählen: Minerva sprang erwachsen aus Jupiters Kopf. Mars und Vulcanus sind Söhne der Juno,
+          Apollo und Diana Zwillinge. Venus ist nach Homer eine Tochter Jupiters, nach einer anderen Sage stieg sie aus
+          dem Schaum des Meeres. Mit Jupiter, Juno, Neptun, Ceres und Vesta sind es die zwölf olympischen Götter.
+      - type: table
+        caption: Wer ist wofür zuständig? In Klammern steht der griechische Name.
+        header: [Gottheit, Bereich]
+        rows:
+          - [Minerva (Athene), Weisheit und Handwerk]
+          - [Mars (Ares), Krieg]
+          - [Vulcanus (Hephaistos), Feuer und Schmiede]
+          - [Apollo (Apollon), "Musik, Dichtung, Heilkunst"]
+          - [Diana (Artemis), Jagd und Wald]
+          - [Merkur (Hermes), "Bote der Götter, Handel"]
+          - [Venus (Aphrodite), Liebe und Schönheit]
+          - [Bacchus (Dionysos), Wein und Feste]
+      - type: note
+        title: "Merke: nicht dasselbe"
+        blocks:
+          - type: text
+            text: >-
+              Die Römer setzten ihre Götter mit griechischen gleich, verehrten sie aber oft anders. Mars war für die
+              Römer der Vater des Romulus und einer ihrer wichtigsten Götter. Die Griechen mochten Ares wenig. Janus,
+              der Gott der Türen mit zwei Gesichtern, hat kein griechisches Gegenstück. In Rom hüteten
+              Priesterinnen, die Vestalinnen, Tag und Nacht ein Feuer der Vesta. Und Pluto ist eigentlich ein griechisches
+              Wort: Die alten Römer nannten den Herrn der Unterwelt Dis Pater oder Orcus.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So heißen die Götter auf Latein. Das I am Anfang von Iānus klingt wie J, das C in Mercurius wie K.
+          Bacchus nannten die Römer auch Līber.
+      - type: vocabulary
+        caption: Die Kinder des Jupiter auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Minerva
+            source: Minerva, Göttin der Weisheit
+            gender: f
+          - target: Mārs
+            source: Mars, Gott des Krieges
+            gender: m
+          - target: Vulcānus
+            source: Vulcanus, Gott der Schmiede
+            gender: m
+          - target: Apollō
+            source: Apollo, Gott der Musik
+            gender: m
+          - target: Diāna
+            source: Diana, Göttin der Jagd
+            gender: f
+          - target: Mercurius
+            source: Merkur, Bote der Götter
+            gender: m
+          - target: Venus
+            source: Venus, Göttin der Liebe
+            gender: f
+          - target: Bacchus
+            source: Bacchus, Gott des Weines
+            gender: m
+          - target: Iānus
+            source: Janus, Gott der Türen
+            gender: m
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: mars-wichtig
+        text: Für die Römer war Mars einer der wichtigsten Götter.
+        answer: true
+        hint: "Lies noch einmal den Kasten „Merke: nicht dasselbe“."
+        explanation: Mars galt als Vater des Romulus. Darum ehrten ihn die Römer viel mehr als die Griechen Ares.
+      - type: matching
+        id: wer-hilft-wem
+        text: Diese Menschen bitten um Hilfe. Ordne jedem die passende Gottheit zu.
+        pairs:
+          - left: Eine Händlerin vor dem Markttag
+            right: Merkur
+          - left: Ein Jäger vor der Jagd
+            right: Diana
+          - left: Ein Sänger vor dem Fest
+            right: Apollo
+          - left: Ein Weinbauer vor der Lese
+            right: Bacchus
+          - left: Eine Weberin an ihrem Webstuhl
+            right: Minerva
+          - left: Ein frisch verliebter junger Mann
+            right: Venus
+        explanation: >-
+          Merkur hilft beim Handel, Diana bei der Jagd, Apollo bei der Musik. Bacchus gehört zum Wein, Minerva zum
+          Handwerk, Venus zur Liebe.
+      - type: language-task
+        id: griechisch-latein
+        task: >-
+          Wie heißen diese griechischen Götter auf Latein? Die Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        direction: to-target
+        form: { accents: ok, case: ok }
+        items:
+          - source: Athene
+            target: Minerva
+            mistakes:
+              - answer: Diāna
+                message: Diana heißt bei den Griechen Artemis. Gesucht ist die Göttin der Weisheit.
+              - answer: Athene
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: Hermes
+            target: Mercurius
+            accepted: [Merkur]
+            mistakes:
+              - answer: Hermes
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: Aphrodite
+            target: Venus
+            mistakes:
+              - answer: Aphrodite
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: "Apollon (Tipp: Der Name bleibt fast gleich.)"
+            target: Apollō
+            mistakes:
+              - answer: Apollon
+                message: "Fast: Auf Latein fällt das n am Ende weg."
+        explanation: Athene heißt auf Latein Minerva, Hermes heißt Mercurius, Aphrodite heißt Venus und Apollon heißt Apollō.
+      - type: single-choice
+        id: warum-mars
+        text: Warum ehrten die Römer Mars so sehr?
+        options:
+          - text: Er war der älteste Sohn Saturns.
+            correct: false
+            info: Mars ist ein Sohn von Jupiter und Juno, also ein Enkel Saturns.
+          - text: Nach der Sage war er der Vater des Romulus.
+            correct: true
+            info: Romulus gründete nach der Sage Rom. Mars war also der göttliche Vater der Römer.
+          - text: Er hatte bei den Griechen die meisten Tempel.
+            correct: false
+            info: Die Griechen mochten Ares wenig und bauten ihm nur wenige Tempel.
+        explanation: Als Vater des Stadtgründers war Mars für die Römer ein Ahnherr.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Der Götterhimmel ist komplett. Von oben schauen die Götter nun auf eine Stadt an der Küste Kleinasiens:
+          Troja. Dort beginnt ein Krieg, an dem sie selbst mitwirken.

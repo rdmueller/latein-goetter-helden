@@ -88,6 +88,8 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
 
 ### Offen / Abweichungen
 
+- Doppelte Aufgaben in Explore: Im Fallback habe ich die Explainer-Abschnitte von Hand an den archetype-Markern eingefügt; `lernapps skills --archetype explainer` hat sie danach noch einmal eingesetzt. Die Duplikate in Code sind per `plan skip` abgehakt; die zwei in Explore bleiben offen (plan hakt keine frühere Phase ab), inhaltlich erledigt. Tooling-Fund für den Creator.
+
 - Wiktionary gibt **Numitōr** und **Troia** (ohne Makron); Lewis & Short haben Numitor, -ōris und Trōia. Vorschlag: Numitor nicht in Übungen; Troia wie Wiktionary (guess).
 - `npx --yes @lernapps/tooling init` ist in dieser Session blockiert; Explore und Plan laufen nach der Fallback-Anleitung von llms.txt. Vor Code muss init laufen.
 
@@ -255,12 +257,13 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] (skipped: doppelt eingetragen, schon erledigt) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite 1.1 Götterfamilie (kapitel-1/goetterfamilie): Einstieg, Stammbaum-SVG Stufe 1, Erzählung, Wörter für die Übungen, mindestens 4 Übungen mit Rückmeldung
+- [x] Musterseite 1.1 Götterfamilie (kapitel-1/goetterfamilie): Einstieg, Stammbaum-SVG Stufe 1, Erzählung, Wörter für die Übungen, mindestens 4 Übungen mit Rückmeldung
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite 1.2 Griechisch und römisch: Stammbaum Stufe 2, Tabelle, Merke-Kasten Unterschiede, Übungen
+      Creator: Musterseite 1.1: Ja, freigegeben – 1.2 bis 1.6 nach diesem Muster.
+- [x] Seite 1.2 Griechisch und römisch: Stammbaum Stufe 2, Tabelle, Merke-Kasten Unterschiede, Übungen
 - [ ] Seite 1.3 Troja: Bildleiste, Kasten Sage oder Geschichte, Stammbaum Helden-Zeile, Sagen-Karte Stufe 1, Übungen
 - [ ] Seite 1.4 Odysseus: Sagen-Karte mit Weg des Odysseus, Stationen, Übungen
 - [ ] Seite 1.5 Aenēās: Gemälde Barocci mit Nachweis, Karte mit Weg des Aenēās, Stammbaum Venus bis Iūlus, Übungen
