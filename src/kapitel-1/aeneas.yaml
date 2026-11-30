@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aeneas – von Troja nach Italien
+description: "Der Trojaner Aeneas flieht aus der brennenden Stadt und kommt nach langer Reise nach Latium."
+competencies: [gruendungsmythos]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Trojaner sucht eine neue Heimat
+    blocks:
+      - type: text
+        text: >-
+          Odysseus ist heimgekehrt. Jetzt folgst du dem Trojaner Aeneas. Danach kannst du erzählen, wie er nach der
+          Sage von Troja nach Italien kam, und erklären, warum er die Römer mit Troja verbindet.
+      - type: single-choice
+        id: einstieg-weg
+        text: Die Römer erzählten, ihr Vorfahr sei aus Troja gekommen. Was musste er tun, um nach Italien zu gelangen?
+        options:
+          - text: Nichts, denn Troja lag gleich neben Rom.
+            correct: false
+            info: Troja lag in der heutigen Türkei, Rom in Italien. Dazwischen liegt das Meer.
+          - text: Mit Schiffen über das Meer fahren.
+            correct: true
+            info: Von Troja nach Italien führt der Weg über das Mittelmeer, wie bei Odysseus.
+          - text: Durch einen Tunnel unter den Bergen gehen.
+            correct: false
+            info: Einen solchen Tunnel gab es nicht. Zwischen Troja und Italien liegt das Meer.
+        explanation: Auch Aeneas musste über das Meer, und auch seine Reise dauerte viele Jahre.
+  - type: section
+    id: erklaerung
+    title: Die Flucht und die lange Reise
+    blocks:
+      - type: text
+        text: >-
+          Die Sage erzählt: Aeneas war ein Trojaner, sein Vater hieß Anchises, seine Mutter war die Göttin Venus. Als
+          Troja brannte, floh er mit seinem alten Vater, seinem kleinen Sohn Julus und den Götterbildern der Stadt.
+      - type: figure
+        image: images/barocci-aeneas.jpg
+        alt: >-
+          Gemälde. Ein Krieger mit Helm trägt einen alten Mann auf dem Rücken, der kleine Figuren in der Hand hält.
+          Links läuft ein Kind, rechts eine Frau. Im Hintergrund brennen Gebäude.
+        caption: >-
+          So malte Federico Barocci 1598 die Flucht aus Troja, rund 1600 Jahre nach dem römischen Dichter Vergil.
+          Rechts flieht Kreusa, die Frau des Aeneas. Das Bild hängt in der Galleria Borghese in Rom.
+        source: "https://commons.wikimedia.org/wiki/File:Aeneas%27_Flight_from_Troy_by_Federico_Barocci.jpg"
+        licence: gemeinfrei
+      - type: figure
+        image: images/stammbaum-3.svg
+        alt: >-
+          Stammbaum: die Göttin Venus und der Trojaner Anchises, darunter ihr Sohn Aeneas mit einem Schiff, darunter
+          sein Sohn Julus mit einer Stadtmauer, dann gestrichelt viele Generationen von Königen von Alba Longa.
+        caption: Der Stammbaum verbindet jetzt Götter und Menschen. Venus kennst du von Seite 2.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Aeneas fuhr mit seinen Schiffen über Kreta und Sizilien. Juno hasste die Trojaner seit dem Urteil des Paris. Sie schickte einen Sturm, der die Schiffe nach Karthago
+          in Afrika trieb. Dort herrschte die Königin Dido. Sie verliebte sich in Aeneas und wollte, dass er bleibt.
+          Doch Jupiter schickte Merkur: Aeneas sollte in Italien ein neues Reich gründen. Aeneas fuhr ab. Dido blieb
+          verzweifelt zurück.
+      - type: figure
+        image: images/karte-3.svg
+        alt: >-
+          Schematische Karte. Eine rote Linie führt von Troja über Kreta und Sizilien nach Karthago in Afrika und von
+          dort über Sizilien nach Latium in Italien. Blass dahinter die Irrfahrt des Odysseus.
+        caption: Die Reise des Aeneas nach der Sage. Rom gibt es noch nicht.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Nach vielen Jahren kam Aeneas nach Latium. Er heiratete Lavinia, die Tochter des Königs Latinus, und
+          gründete die Stadt Lavinium. Sein Sohn Julus gründete später Alba Longa. Die Reise erzählt Vergil in
+          seinem Gedicht Aeneis, die Zeit danach zum Beispiel der römische Geschichtsschreiber Livius.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Aeneas ist eine Gestalt der Sage. Er verbindet die griechischen Sagen mit Rom: Die Römer sahen sich als
+              Nachfahren der Trojaner und der Göttin Venus.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Das I am Anfang von Iūlus klingt wie J. Julus hieß auch Ascanius.
+      - type: vocabulary
+        caption: Aeneas auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Aenēās
+            source: Aeneas
+            gender: m
+          - target: Anchīsēs
+            source: Anchises, Vater des Aeneas
+            gender: m
+          - target: Iūlus
+            source: Julus, Sohn des Aeneas
+            gender: m
+          - target: Dīdō
+            source: Dido, Königin von Karthago
+            gender: f
+          - target: pater
+            source: der Vater
+            gender: m
+          - target: fīlius
+            source: der Sohn
+            gender: m
+          - target: rēgīna
+            source: die Königin
+            gender: f
+          - target: nāvis
+            source: das Schiff
+            gender: f
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: aeneas-rom
+        text: Aeneas hat die Stadt Rom gegründet.
+        answer: false
+        hint: Lies noch einmal, welche Stadt Aeneas in Latium gründete.
+        explanation: Aeneas gründete Lavinium, sein Sohn Julus Alba Longa. Rom entstand nach der Sage erst viele Generationen später.
+      - type: matching
+        id: helfer-und-gegner
+        text: Wer tat was auf der Reise des Aeneas?
+        pairs:
+          - left: Juno
+            right: schickte einen Sturm
+          - left: Dido
+            right: wollte ihn in Karthago halten
+          - left: Merkur
+            right: brachte Jupiters Auftrag
+          - left: Latinus
+            right: gab ihm seine Tochter zur Frau
+        explanation: >-
+          Juno hasste die Trojaner und schickte den Sturm. Dido liebte Aeneas, Merkur brachte ihm den Auftrag
+          Jupiters, und König Latinus gab ihm Lavinia zur Frau.
+      - type: single-choice
+        id: warum-weiter
+        text: Warum verließ Aeneas Karthago?
+        options:
+          - text: Dido schickte ihn fort.
+            correct: false
+            info: Im Gegenteil, Dido wollte, dass er bleibt.
+          - text: Die Karthager besiegten ihn in einem Krieg.
+            correct: false
+            info: Von einem Krieg in Karthago erzählt die Sage nicht. Aeneas ging freiwillig.
+          - text: Jupiter ließ ihm sagen, er solle in Italien ein neues Reich gründen.
+            correct: true
+            info: Merkur brachte ihm die Botschaft des Jupiter.
+        explanation: Aeneas folgte dem Auftrag der Götter, auch wenn es Dido das Herz brach.
+      - type: language-task
+        id: woerter-aeneas
+        task: Schreibe das lateinische Wort. Die Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        direction: to-target
+        form: { accents: ok, case: ok }
+        items:
+          - source: der Vater
+            target: pater
+          - source: der Sohn
+            target: fīlius
+            mistakes:
+              - answer: pater
+                message: Pater heißt Vater. Gesucht ist der Sohn.
+          - source: die Königin
+            target: rēgīna
+          - source: das Schiff
+            target: nāvis
+        explanation: Vater heißt pater, Sohn heißt fīlius, Königin heißt rēgīna und Schiff heißt nāvis.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Aeneas ist in Latium angekommen, aber Rom gibt es noch nicht. Viele Generationen später werden in Alba
+          Longa Zwillinge geboren: Romulus und Remus.

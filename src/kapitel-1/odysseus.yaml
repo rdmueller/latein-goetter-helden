@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Irrfahrten des Odysseus
+description: "Zehn Jahre bis nach Hause: die wichtigsten Stationen der Odyssee in der richtigen Reihenfolge."
+competencies: [trojanischer-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine lange Heimreise
+    blocks:
+      - type: text
+        text: >-
+          Troja ist gefallen, die Griechen fahren heim. Auf dieser Seite folgst du Odysseus, dem König der Insel
+          Ithaka. Danach kannst du die wichtigsten Stationen seiner Irrfahrt nennen und in die richtige Reihenfolge
+          bringen.
+      - type: single-choice
+        id: einstieg-heimreise
+        text: Du segelst mit einem Holzschiff übers Meer, ohne Motor und ohne Karte. Was kann dich am ehesten aufhalten?
+        options:
+          - text: Stürme und Gegenwind
+            correct: true
+            info: Ein Segelschiff ist auf den Wind angewiesen. Sturm und Gegenwind können es weit vom Kurs abbringen.
+          - text: Ein Stau auf der Straße
+            correct: false
+            info: Auf dem Meer gibt es keine Straßen. Ein Segelschiff hängt vom Wind ab.
+          - text: Zu viele Häfen in der Nähe
+            correct: false
+            info: Häfen helfen eher, weil man dort Schutz und Wasser findet.
+        explanation: In der Sage halten Stürme, Ungeheuer und zornige Götter Odysseus zehn Jahre lang auf.
+  - type: section
+    id: erklaerung
+    title: Von Troja nach Ithaka
+    blocks:
+      - type: text
+        text: >-
+          Odysseus war klug und listig, das hölzerne Pferd war seine Idee. Trotzdem brauchte er zehn Jahre bis nach
+          Hause. Erzählt hat das der Dichter Homer in der Odyssee.
+      - type: text
+        text: >-
+          Nach ersten Abenteuern gerieten Odysseus und seine Gefährten in die Höhle des Kyklopen Polyphem, eines einäugigen Riesen.
+          Odysseus sagte, er heiße „Niemand“. Er machte den Riesen betrunken und blendete ihn. Als Polyphem rief:
+          „Niemand tut mir etwas!“, kam ihm keiner zu Hilfe. Polyphems Vater war Neptun. Von nun an war der Gott des
+          Meeres zornig auf Odysseus.
+      - type: figure
+        image: images/karte-2.svg
+        alt: >-
+          Schematische Karte. Eine blaue gestrichelte Linie führt von Troja in einem weiten Bogen über das Meer, an
+          Afrika, Sizilien und Italien vorbei, nach Ithaka.
+        caption: >-
+          Wo die Stationen lagen, weiß niemand. Spätere Leser suchten sie in Italien und Sizilien. Die Linie zeigt nur
+          ungefähr, wie weit Odysseus umherirrte.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Danach schenkte ihm der Windgott Aiolos einen Sack voller Winde. Die Gefährten öffneten ihn heimlich, und ein
+          Sturm trieb sie zurück. Die Zauberin Kirke verwandelte Gefährten in Schweine. An den Sirenen, deren Gesang
+          Seeleute ins Verderben lockte, fuhren sie vorbei: Die Gefährten hatten Wachs in den Ohren, Odysseus ließ
+          sich an den Mast binden. Dann mussten sie zwischen dem Ungeheuer Skylla und dem Strudel Charybdis hindurch.
+      - type: text
+        text: >-
+          Zuletzt kam Odysseus allein nach Ithaka. Dort wartete seine Frau Penelope noch immer auf ihn.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: So heißen die Figuren der Odyssee auf Latein. Das C in Circē klingt wie K.
+      - type: vocabulary
+        caption: Die Odyssee auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Ulixēs
+            source: Odysseus
+            gender: m
+          - target: Polyphēmus
+            source: Polyphem, ein Kyklop
+            gender: m
+          - target: Aeolus
+            source: Aiolos, Gott der Winde
+            gender: m
+          - target: Circē
+            source: Kirke, eine Zauberin
+            gender: f
+          - target: Sīrēnēs
+            source: die Sirenen
+            gender: f
+          - target: Scylla
+            source: Skylla, ein Ungeheuer
+            gender: f
+          - target: Charybdis
+            source: Charybdis, ein Strudel
+            gender: f
+          - target: Ithaca
+            source: Ithaka
+            gender: f
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: odysseus-trojaner
+        text: Odysseus kämpfte im Trojanischen Krieg auf der Seite der Trojaner.
+        answer: false
+        hint: Denk an das hölzerne Pferd. Wer hatte die Idee, und wem half sie?
+        explanation: Odysseus war ein Grieche. Mit seiner List vom hölzernen Pferd besiegten die Griechen Troja.
+      - type: matching
+        id: station-gefahr
+        text: Ordne jeder Station zu, was dort geschah.
+        pairs:
+          - left: Polyphem
+            right: Einäugiger Riese in einer Höhle
+          - left: Aiolos
+            right: Ein Sack voller Winde
+          - left: Kirke
+            right: Verwandelt Männer in Schweine
+          - left: Sirenen
+            right: Gesang, der Seeleute lockt
+          - left: Skylla und Charybdis
+            right: Ungeheuer und Strudel
+        explanation: >-
+          Polyphem ist der einäugige Riese. Aiolos gibt den Sack mit den Winden, Kirke verzaubert. Die Sirenen locken
+          mit Gesang, Skylla und Charybdis sind Ungeheuer und Strudel.
+      - type: single-choice
+        id: warum-niemand
+        text: Warum half Odysseus der falsche Name „Niemand“?
+        options:
+          - text: Polyphem konnte sich keine schwierigen Namen merken.
+            correct: false
+            info: Davon erzählt die Sage nichts. Der Name wirkte erst, als Polyphem um Hilfe rief.
+          - text: Neptun hörte den Namen und verzieh Odysseus.
+            correct: false
+            info: Neptun verzieh nicht. Er war von da an zornig auf Odysseus.
+          - text: Polyphem rief „Niemand tut mir etwas“, also kam keiner zu Hilfe.
+            correct: true
+            info: Die anderen Kyklopen dachten, Polyphem sei gar nichts passiert.
+        explanation: Der Name war eine List. Wer „Niemand tut mir etwas“ hört, kommt nicht zu Hilfe.
+      - type: ordering
+        id: odyssee-ordnen
+        text: Bringe die Stationen der Irrfahrt in die richtige Reihenfolge.
+        items:
+          - Odysseus blendet den Kyklopen Polyphem.
+          - Die Gefährten öffnen den Sack des Aiolos.
+          - Kirke verwandelt Gefährten in Schweine.
+          - Odysseus lässt sich an den Mast binden.
+          - Das Schiff fährt zwischen Skylla und Charybdis hindurch.
+          - Odysseus kommt nach Ithaka zurück.
+        explanation: Polyphem, Aiolos, Kirke, die Sirenen, Skylla und Charybdis, zuletzt Ithaka.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Odysseus ist zu Hause. Doch ein anderer ist noch unterwegs: der Trojaner Aeneas. Seine Reise führt nicht
+          heim, sondern in ein neues Land.

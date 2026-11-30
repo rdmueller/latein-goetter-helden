@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/antike-kultur
+title: Götter und Helden
+intro: Lerne die Götter der Griechen und Römer kennen und folge den Sagen vom Olymp über Troja bis zur Gründung Roms. Ein Stammbaum wächst dabei mit.
+languages: [de]
+chapters: [kapitel-1]

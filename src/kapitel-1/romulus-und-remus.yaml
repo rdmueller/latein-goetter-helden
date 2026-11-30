@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Romulus und Remus
+description: "Die Zwillinge, die Wölfin und die Gründung Roms: was die Sage erzählt und was sie für die Römer bedeutete."
+competencies: [gruendungsmythos]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die letzte Station heißt Rom
+    blocks:
+      - type: text
+        text: >-
+          Aeneas ist in Latium angekommen. Auf dieser letzten Station erfährst du, wie nach der Sage Rom gegründet
+          wurde. Danach kannst du die Sage erzählen und erklären, warum die Römer so gern von ihren göttlichen
+          Vorfahren sprachen.
+      - type: number
+        id: einstieg-jahre
+        text: >-
+          Nach römischer Überlieferung wurde Rom 753 v. Chr. gegründet. Wie viele Jahre liegen zwischen 753 v. Chr. und
+          dem Jahr 2000? Bis zu ein Jahr daneben zählt als richtig.
+        answer: 2752
+        tolerance: 1
+        unit: Jahre
+        mistakes:
+          - answer: 1247
+            message: Du hast 753 von 2000 abgezogen. Die Jahre vor Christi Geburt musst du aber dazuzählen.
+        hint: Zähle die Jahre bis Christi Geburt und die Jahre danach zusammen.
+        explanation: >-
+          753 + 2000 = 2753. Weil es kein Jahr 0 gibt, zieht man 1 ab: 2752 Jahre.
+  - type: section
+    id: erklaerung
+    title: Die Zwillinge und die Wölfin
+    blocks:
+      - type: text
+        text: >-
+          Die Sage erzählt: Julus, der Sohn des Aeneas, hatte Alba Longa gegründet. Viele Generationen später herrschte dort König Amulius. Er hatte seinen älteren Bruder vom Thron gestoßen.
+          Dessen Tochter Rhea Silvia musste Priesterin der Vesta werden. Diese Priesterinnen durften nicht heiraten. So
+          sollte sie keine Kinder bekommen. Doch der Gott
+          Mars wurde Vater ihrer Zwillinge Romulus und Remus.
+      - type: figure
+        image: images/stammbaum-4.svg
+        alt: >-
+          Stammbaum: oben grau Venus und Anchises, Aeneas und Julus, gestrichelt die Könige von Alba Longa. Darunter
+          Rhea Silvia mit einer Flamme und der Gott Mars, ihre Zwillinge Romulus und Remus mit einer Wölfin.
+        caption: Der Stammbaum verbindet jetzt Venus und Mars mit Romulus und Remus. Rhea Silvia stammt von den Königen von Alba Longa ab.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Amulius ließ die Babys in einem Korb auf dem Fluss Tiber aussetzen. Der Korb blieb am Ufer hängen. Eine Wölfin
+          fand die Kinder und säugte sie. Der Hirte Faustulus nahm sie mit und zog sie mit seiner Frau groß.
+      - type: figure
+        image: images/rubens-romulus-remus.jpg
+        alt: >-
+          Gemälde. Am Ufer eines Flusses liegt eine Wölfin, zwei kleine Kinder trinken bei ihr. Links sitzt ein alter
+          Mann mit Bart, rechts kommt ein Hirte mit Hut aus dem Gebüsch.
+        caption: >-
+          Peter Paul Rubens malte die Szene um 1615. Links sitzt der Flussgott Tiber, rechts kommt ein Hirte, wohl Faustulus.
+          Das Bild hängt in den Kapitolinischen Museen in Rom.
+        source: "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Romulus_and_Remus_-_Google_Art_Project.jpg"
+        licence: gemeinfrei
+      - type: text
+        text: >-
+          Als Erwachsene stürzten die Brüder Amulius und gaben den Thron ihrem Großvater zurück, dem älteren Bruder des Amulius. Dann wollten sie dort eine Stadt gründen, wo sie gerettet
+          worden waren. Doch sie stritten, wer König werden sollte. Im Streit kam Remus ums Leben. Livius erzählt zwei Fassungen: Remus starb im Handgemenge, oder Romulus tötete ihn, weil er über die Mauer
+          gesprungen war, die Romulus gerade baute. Romulus wurde der erste König. Nach ihm heißt die Stadt Rom.
+      - type: note
+        title: "Merke: 753 ist Überlieferung"
+        blocks:
+          - type: text
+            text: >-
+              Das Jahr 753 v. Chr. haben römische Gelehrte viel später berechnet. Belegt ist es nicht. Archäologen
+              fanden aber auf dem Palatin, einem Hügel Roms, Reste von Hütten aus dieser Zeit.
+      - type: text
+        text: >-
+          Was die Sage für die Römer bedeutete: Sie stammten von Venus ab, über Aeneas, und von Mars, über Romulus.
+          Ihre Stadt schien von den Göttern gewollt. Die Familie des berühmten Feldherrn Julius Caesar führte sich sogar auf Julus zurück.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Die Gründung Roms auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Rōmulus
+            source: Romulus
+            gender: m
+          - target: Remus
+            source: Remus
+            gender: m
+          - target: Amūlius
+            source: Amulius, König von Alba Longa
+            gender: m
+          - target: Faustulus
+            source: Faustulus, ein Hirte
+            gender: m
+          - target: lupa
+            source: die Wölfin
+            gender: f
+          - target: Tiberis
+            source: der Tiber
+            gender: m
+          - target: Rōma
+            source: Rom
+            gender: f
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: rom-ordnen
+        text: Bringe die Sage in die richtige Reihenfolge.
+        items:
+          - Amulius stößt seinen Bruder vom Thron.
+          - Rhea Silvia bekommt Zwillinge.
+          - Die Zwillinge werden auf dem Tiber ausgesetzt.
+          - Faustulus zieht die Brüder groß.
+          - Die Brüder stürzen Amulius.
+          - Romulus wird der erste König Roms.
+        explanation: Erst der Thronraub des Amulius, dann die Zwillinge, ihre Rettung und ihr Sieg über Amulius. Zuletzt gründet Romulus Rom.
+      - type: true-false
+        id: datum-bewiesen
+        text: Dass Rom genau 753 v. Chr. gegründet wurde, ist durch Funde bewiesen.
+        answer: false
+        hint: "Lies noch einmal den Kasten „Merke: 753 ist Überlieferung“."
+        explanation: Das Jahr haben römische Gelehrte berechnet. Funde zeigen nur, dass auf dem Palatin damals schon Menschen lebten.
+      - type: matching
+        id: wer-war-wer
+        text: Rückblick auf das Kapitel. Wer tat was?
+        pairs:
+          - left: Aeneas
+            right: floh aus Troja nach Latium
+          - left: Julus
+            right: gründete Alba Longa
+          - left: Amulius
+            right: ließ die Zwillinge aussetzen
+          - left: Faustulus
+            right: zog die Zwillinge groß
+          - left: Romulus
+            right: wurde der erste König Roms
+        explanation: >-
+          Aeneas kam aus Troja nach Latium, Julus gründete Alba Longa. Amulius setzte die Zwillinge aus, Faustulus zog
+          sie groß, Romulus wurde König.
+      - type: single-choice
+        id: warum-goetter
+        text: Warum erzählten die Römer gern, dass sie von Venus und Mars abstammten?
+        options:
+          - text: Venus und Mars hatten die Stadtmauer gebaut.
+            correct: false
+            info: Die Mauer baute nach der Sage Romulus. Die Götter waren Vorfahren, keine Bauleute.
+          - text: So wollten sie zeigen, dass Rom älter ist als Troja.
+            correct: false
+            info: Rom ist nach der Sage viel jünger als Troja. Aeneas kam ja aus dem zerstörten Troja.
+          - text: Mit göttlichen Vorfahren schien Rom von den Göttern gewollt.
+            correct: true
+            info: Venus und Mars machten die Römer zu einem besonderen Volk, so sahen sie es.
+        explanation: Die Abstammung von Göttern gab den Römern Stolz und das Gefühl, eine besondere Aufgabe zu haben.
+  - type: section
+    id: rueckblick
+    title: Rückblick auf die Reise
+    blocks:
+      - type: figure
+        image: images/karte-4.svg
+        alt: >-
+          Schematische Karte mit allen Stationen: Olymp, Troja, Ithaka, Kreta, Karthago und Latium, blass die Wege von
+          Odysseus und Aeneas. Neu und rot markiert: Rom in Latium, am Fluss Tiber.
+        caption: Die Reise ist am Ziel. Rom liegt in Latium am Tiber.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Du bist vom Olymp über Troja bis nach Rom gereist. Du kennst die Götter mit ihren Attributen, die Sage vom
+          Trojanischen Krieg, die Irrfahrt des Odysseus und beide Teile der Gründungssage: Aeneas sowie Romulus und
+          Remus.

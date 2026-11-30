@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Olymp nach Troja und Rom
+summary: Die Götterfamilie, der Trojanische Krieg, die Irrfahrten des Odysseus und die Sagen von Aeneas, Romulus und Remus.
+pages: [goetterfamilie, goetter-griechisch-roemisch, troja, odysseus, aeneas, romulus-und-remus]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kapitel-1/goetterfamilie/#roemische-namen
+        - /kapitel-1/goetterfamilie/#sage-ordnen
+        - /kapitel-1/goetter-griechisch-roemisch/#wer-hilft-wem
+        - /kapitel-1/goetter-griechisch-roemisch/#griechisch-latein
+    - exercises:
+        - /kapitel-1/troja/#troja-ordnen
+        - /kapitel-1/troja/#warum-pferd
+        - /kapitel-1/odysseus/#odyssee-ordnen
+        - /kapitel-1/odysseus/#station-gefahr
+    - exercises:
+        - /kapitel-1/aeneas/#helfer-und-gegner
+        - /kapitel-1/aeneas/#warum-weiter
+        - /kapitel-1/romulus-und-remus/#rom-ordnen
+        - /kapitel-1/romulus-und-remus/#wer-war-wer

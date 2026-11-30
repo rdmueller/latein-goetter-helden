@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Götterfamilie auf dem Olymp
+description: "Saturn und seine sechs Kinder: wer wofür zuständig ist und woran man die Götter auf Bildern erkennt."
+competencies: [roemische-goetter]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Reise beginnt bei den Göttern
+    blocks:
+      - type: text
+        text: >-
+          Auf dieser Seite lernst du die erste Götterfamilie kennen: Saturn und seine sechs Kinder. Danach kannst du
+          sagen, wer wofür zuständig ist, und die römischen und griechischen Namen einander zuordnen. Unsere Reise
+          beginnt ganz oben, dort, wo die Götter wohnen.
+      - type: single-choice
+        id: einstieg-gewitter
+        text: Es blitzt und donnert. Die Römer glaubten, ein Gott mache das. Was für ein Gott könnte das sein?
+        options:
+          - text: Die Göttin, die das Feuer im Herd hütet
+            correct: false
+            info: Sie schützt das Feuer im Haus. Ein Gewitter kommt aber vom Himmel.
+          - text: Der Gott, der über den Himmel herrscht
+            correct: true
+            info: Blitz und Donner kommen vom Himmel, also von seinem Herrscher.
+          - text: Der Gott, der unter der Erde herrscht
+            correct: false
+            info: Unter der Erde gibt es kein Gewitter. Blitze zucken am Himmel.
+        explanation: Für Himmel und Wetter war Jupiter zuständig. Sein Kennzeichen ist der Blitz.
+  - type: section
+    id: erklaerung
+    title: Saturn und seine Kinder
+    blocks:
+      - type: text
+        text: >-
+          Griechen und Römer glaubten an viele Götter. Die wichtigsten wohnten nach ihrem Glauben auf dem Olymp, dem
+          höchsten Berg Griechenlands. Wie Menschen hatten sie Eltern, Geschwister und Streit. Die Geschichten über
+          sie nennen wir Mythen oder Sagen. Die Römer hatten eigene Götter. Später setzten sie diese mit griechischen
+          Göttern gleich und übernahmen viele griechische Mythen.
+      - type: figure
+        image: images/stammbaum-1.svg
+        alt: >-
+          Stammbaum. Oben Saturn mit einer Sichel und Ops mit einem Stein in Tüchern. Darunter ihre sechs Kinder vom
+          ältesten zum jüngsten, jedes in einem Kreis mit seinem Kennzeichen: Vesta mit einer Flamme, Ceres mit einer
+          Ähre, Juno mit einer Pfauenfeder, Pluto mit dem dreiköpfigen Hund Kerberos, Neptun mit einem Dreizack und
+          Jupiter mit einem Blitz.
+        caption: >-
+          Der Stammbaum wächst auf jeder Seite. Die Kinder stehen nach dem Alter: oben links die älteste, Vesta, unten
+          rechts der jüngste, Jupiter. Jede Figur trägt ihr Attribut, ein Kennzeichen, an dem du sie auf Bildern
+          erkennst.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Die Attribute: Saturn hält eine Sichel, Ops den Stein aus der Sage. Jupiter trägt den Blitz, Neptun den
+          Dreizack. Juno trägt eine Pfauenfeder, denn der Pfau ist ihr heiliger Vogel. Pluto bewacht der dreiköpfige Hund Kerberos. Ceres
+          hält eine Ähre, Vesta eine Flamme.
+      - type: text
+        text: >-
+          Der Mythos erzählt: Saturn herrschte über die Welt. Eine Vorhersage warnte ihn, eines seiner Kinder werde
+          ihn stürzen. Darum verschluckte er jedes Kind gleich nach der Geburt. Seine Frau Ops rettete das jüngste,
+          Jupiter. Sie wickelte einen Stein in Tücher und gab ihn Saturn. Der merkte nichts und verschluckte den Stein.
+      - type: text
+        text: >-
+          Jupiter wuchs heimlich auf der Insel Kreta auf. Später brachte er Saturn mit einer List dazu, die
+          Geschwister wieder auszuspucken. Gemeinsam besiegten sie ihren Vater. Dann losten die drei Brüder die Welt
+          aus: Jupiter bekam den Himmel, Neptun das Meer und Pluto die Unterwelt.
+      - type: table
+        caption: Wer ist wofür zuständig? In Klammern steht der griechische Name.
+        header: [Gottheit, Bereich]
+        rows:
+          - [Jupiter (Zeus), "König der Götter: Himmel und Wetter"]
+          - [Juno (Hera), "Königin der Götter: Ehe und Frauen"]
+          - [Neptun (Poseidon), Meer]
+          - [Pluto (Hades), "Unterwelt, das Reich der Toten"]
+          - [Ceres (Demeter), Getreide und Ernte]
+          - [Vesta (Hestia), "Feuer im Herd, Haus und Familie"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Pluto wohnt nicht auf dem Olymp, sondern in seinem Reich unter der Erde. Darum zählt man ihn meist nicht
+              zu den Göttern des Olymp. Nach Ceres heißen übrigens die Cerealien, also Getreideflocken.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So heißen die Götter auf Latein. Der Strich über einem Vokal (ā, ē, ō, ū) zeigt: Dieser Vokal wird lang
+          gesprochen. Das I am Anfang von Iuppiter und Iūnō klingt wie J, das C wie K (Cerēs: Keres) und das V wie W
+          (Vesta: Westa). (m) heißt männlich, (f) weiblich.
+      - type: vocabulary
+        caption: Die Götterfamilie auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Sāturnus
+            source: Saturn, Vater der ersten Götterfamilie
+            gender: m
+          - target: Ops
+            source: Ops, Mutter der ersten Götterfamilie
+            gender: f
+          - target: Vesta
+            source: Vesta, Göttin des Herdfeuers
+            gender: f
+          - target: Cerēs
+            source: Ceres, Göttin des Getreides
+            gender: f
+          - target: Iūnō
+            source: Juno, Königin der Götter
+            gender: f
+          - target: Plūtō
+            source: Pluto, Gott der Unterwelt
+            gender: m
+          - target: Neptūnus
+            source: Neptun, Gott des Meeres
+            gender: m
+          - target: Iuppiter
+            source: Jupiter, König der Götter
+            gender: m
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: eigene-goetter
+        text: Die Römer hatten keine eigenen Götter. Sie haben einfach die griechischen übernommen.
+        answer: false
+        hint: Lies noch einmal den ersten Absatz der Erklärung.
+        explanation: Die Römer hatten eigene Götter, etwa Vesta. Später setzten sie diese mit griechischen gleich.
+      - type: matching
+        id: attribut-bereich
+        text: Welches Attribut passt zu welchem Bereich? Denke an die Gottheit, die es trägt.
+        pairs:
+          - left: Blitz
+            right: Himmel und Wetter
+          - left: Pfauenfeder
+            right: Ehe und Frauen
+          - left: Dreizack
+            right: Meer
+          - left: dreiköpfiger Hund
+            right: Unterwelt
+          - left: Ähre
+            right: Getreide und Ernte
+          - left: Flamme
+            right: Feuer im Herd
+        explanation: >-
+          Blitz: Jupiter, Himmel. Pfauenfeder: Juno, Ehe. Dreizack: Neptun, Meer. Kerberos: Pluto, Unterwelt. Ähre: Ceres,
+          Getreide. Flamme: Vesta, Herdfeuer.
+      - type: single-choice
+        id: ernte-bitten
+        text: Eine römische Bäuerin betet um eine gute Ernte. An wen wendet sie sich?
+        options:
+          - text: Vesta
+            correct: false
+            info: Vesta hütet das Feuer im Herd und schützt Haus und Familie. Für die Felder ist ihre Schwester Ceres da.
+          - text: Juno
+            correct: false
+            info: Juno schützt die Ehe und die Frauen, nicht die Ernte.
+          - text: Ceres
+            correct: true
+            info: Ceres ist die Göttin des Getreides und der Ernte.
+          - text: Neptun
+            correct: false
+            info: Neptun herrscht über das Meer, nicht über Felder.
+        explanation: Für die Ernte war Ceres zuständig.
+      - type: language-task
+        id: roemische-namen
+        task: >-
+          Die Griechen nannten diese Götter anders als die Römer. Schreibe den lateinischen Namen. Die Längenstriche
+          musst du nicht schreiben.
+        languages: { source: de, target: la }
+        direction: to-target
+        form: { accents: ok, case: ok }
+        items:
+          - source: Poseidon
+            target: Neptūnus
+            accepted: [Neptun]
+            mistakes:
+              - answer: Iuppiter
+                message: Iuppiter herrscht über den Himmel. Gesucht ist das Meer.
+              - answer: Zeus
+                message: Zeus ist der Himmelsgott. Gesucht ist der Gott des Meeres.
+              - answer: Plūtō
+                message: Pluto herrscht über die Unterwelt. Gesucht ist der Gott des Meeres.
+              - answer: Poseidon
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: Hera
+            target: (Iūnō|Jūnō)
+            mistakes:
+              - answer: Vesta
+                message: Vesta heißt bei den Griechen Hestia. Gesucht ist die Königin der Götter.
+              - answer: Hera
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: Demeter
+            target: Cerēs
+            mistakes:
+              - answer: Vesta
+                message: Vesta hütet das Herdfeuer. Gesucht ist die Göttin des Getreides.
+              - answer: Demeter
+                message: Das ist der griechische Name. Gesucht ist der römische.
+          - source: Hades
+            target: Plūtō
+            mistakes:
+              - answer: Neptūnus
+                message: Poseidon heißt bei den Römern Neptūnus. Gesucht ist der Herr der Unterwelt.
+              - answer: Hades
+                message: Das ist der griechische Name. Gesucht ist der römische.
+        explanation: Poseidon heißt bei den Römern Neptūnus, Hera heißt Iūnō, Demeter heißt Cerēs und Hades heißt Plūtō.
+      - type: ordering
+        id: sage-ordnen
+        text: Bringe die Sage in die richtige Reihenfolge.
+        items:
+          - Eine Vorhersage warnt Saturn vor seinen Kindern.
+          - Saturn verschluckt seine Kinder.
+          - Ops gibt Saturn einen Stein statt Jupiter.
+          - Jupiter wächst heimlich auf Kreta auf.
+          - Saturn muss die Geschwister ausspucken.
+          - Die drei Brüder losen die Welt aus.
+        explanation: Erst die Vorhersage, dann das Verschlucken, der Stein, Kreta, die Befreiung und zuletzt das Losen.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Die sechs Geschwister kennst du jetzt. Auf der nächsten Seite bekommt Jupiter Kinder. Und du erfährst, wo
+          Römer und Griechen ihre Götter verschieden verehrten.
