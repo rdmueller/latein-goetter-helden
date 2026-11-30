@@ -2,7 +2,7 @@
 """Erzeugt den wachsenden Stammbaum der Götter und Helden als SVG.
 
 Aufruf (im App-Ordner): python3 .vibe/tools/stammbaum.py
-Schreibt src/images/stammbaum-<stufe>.svg für jede Stufe in STUFEN.
+Schreibt src/images/<name>.svg für jeden Eintrag in DATEIEN (Stammbaum-Stufen und Helden-Tafel).
 Regeln: 640 px breit, Schrift >= 24, Legende unten links, unten rechts frei (Lizenz-Badge).
 Neue Figuren einer Stufe: dunkelrot; ältere: grau.
 """
@@ -128,7 +128,216 @@ def stufe_1():
         "Neptun und Jupiter, jedes mit seinem Attribut")
 
 
-STUFEN = {1: stufe_1}
+def eule():
+    return ('<ellipse cx="0" cy="6" rx="20" ry="26" fill="#8a6a45" stroke="#4a3520" stroke-width="2"/>'
+            '<polygon points="-18,-14 -12,-30 -6,-16" fill="#8a6a45"/><polygon points="18,-14 12,-30 6,-16" fill="#8a6a45"/>'
+            '<circle cx="-8" cy="-6" r="8" fill="#fff"/><circle cx="8" cy="-6" r="8" fill="#fff"/>'
+            '<circle cx="-8" cy="-6" r="4" fill="#111"/><circle cx="8" cy="-6" r="4" fill="#111"/>'
+            '<polygon points="-3,2 3,2 0,9" fill="#d9a520"/>')
+
+
+def helm():
+    return ('<line x1="22" y1="-34" x2="-20" y2="34" stroke="#6b4a2a" stroke-width="4"/>'
+            '<polygon points="22,-34 18,-24 26,-26" fill="#777"/>'
+            '<path d="M-20,14 Q-22,-18 0,-20 Q22,-18 20,14 L10,14 L10,0 L-10,0 L-10,14 Z" fill="#c9a227" '
+            'stroke="#6b5200" stroke-width="2"/>'
+            '<path d="M-16,-20 Q0,-42 18,-22 Q2,-30 -16,-20 Z" fill="#b22222"/>')
+
+
+def leier():
+    return ('<path d="M-16,24 Q-26,-6 -14,-30 M16,24 Q26,-6 14,-30" fill="none" stroke="#8a6410" stroke-width="5" '
+            'stroke-linecap="round"/><line x1="-18" y1="-22" x2="18" y2="-22" stroke="#8a6410" stroke-width="4"/>'
+            '<rect x="-18" y="20" width="36" height="8" rx="3" fill="#8a6410"/>'
+            '<g stroke="#555" stroke-width="1.5"><line x1="-8" y1="-22" x2="-8" y2="20"/><line x1="0" y1="-22" '
+            'x2="0" y2="20"/><line x1="8" y1="-22" x2="8" y2="20"/></g>')
+
+
+def bogen():
+    return ('<path d="M-6,-32 Q26,0 -6,32" fill="none" stroke="#6b4a2a" stroke-width="5"/>'
+            '<line x1="-6" y1="-32" x2="-6" y2="32" stroke="#555" stroke-width="1.5"/>'
+            '<line x1="-26" y1="0" x2="24" y2="0" stroke="#333" stroke-width="3"/>'
+            '<polygon points="28,0 18,-6 18,6" fill="#333"/><polygon points="-26,0 -32,-6 -22,0 -32,6" fill="#b22222"/>')
+
+
+def fluegelhut():
+    return ('<ellipse cx="0" cy="10" rx="30" ry="8" fill="#6d7b8a" stroke="#333" stroke-width="2"/>'
+            '<path d="M-14,8 Q-14,-12 0,-12 Q14,-12 14,8 Z" fill="#6d7b8a" stroke="#333" stroke-width="2"/>'
+            '<path d="M-14,0 Q-30,-6 -34,-22 Q-24,-14 -14,-12 Z M14,0 Q30,-6 34,-22 Q24,-14 14,-12 Z" fill="#fff" '
+            'stroke="#555" stroke-width="1.5"/>')
+
+
+def hammer():
+    return ('<path d="M-26,14 L26,14 L20,24 L-20,24 Z M-14,24 L14,24 L10,32 L-10,32 Z" fill="#555"/>'
+            '<path d="M-26,14 Q-30,6 -18,6 L18,6 L18,14 Z" fill="#555"/>'
+            '<line x1="-10" y1="0" x2="16" y2="-28" stroke="#6b4a2a" stroke-width="5" stroke-linecap="round"/>'
+            '<rect x="-22" y="-10" width="22" height="12" rx="2" fill="#333" transform="rotate(-48 -11 -4)"/>')
+
+
+def muschel():
+    rippen = "".join(f'<line x1="0" y1="22" x2="{x}" y2="-18" stroke="#c98a6a" stroke-width="2"/>'
+                     for x in (-24, -12, 0, 12, 24))
+    return ('<path d="M0,22 L-30,-8 Q-20,-30 0,-30 Q20,-30 30,-8 Z" fill="#f4d3c0" stroke="#a0604a" '
+            'stroke-width="2"/>' + rippen + '<rect x="-8" y="20" width="16" height="8" rx="2" fill="#f4d3c0" '
+            'stroke="#a0604a" stroke-width="2"/>')
+
+
+def traube():
+    punkte = ((-12, -6), (0, -6), (12, -6), (-6, 6), (6, 6), (-12, 6), (12, 6), (0, 18), (-6, 30) , (6, 18))
+    beeren = "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="#6a2c70" stroke="#3a0c40" stroke-width="1"/>'
+                     for x, y in punkte[:9])
+    return ('<path d="M0,-14 L0,-30 M0,-24 Q14,-36 24,-24 Q12,-18 0,-24" fill="#3d6b35" stroke="#3d6b35" '
+            'stroke-width="3"/>' + beeren)
+
+
+def mensch():
+    return ('<circle cx="0" cy="-12" r="12" fill="#7a6a5a"/>'
+            '<path d="M-22,30 Q-22,4 0,4 Q22,4 22,30 Z" fill="#7a6a5a"/>')
+
+
+def schiff():
+    return ('<path d="M-30,10 L30,10 L20,26 L-20,26 Z" fill="#6b4a2a"/>'
+            '<line x1="0" y1="10" x2="0" y2="-30" stroke="#333" stroke-width="3"/>'
+            '<path d="M2,-28 L24,4 L2,4 Z" fill="#f4ecd8" stroke="#8a7f60" stroke-width="1.5"/>'
+            '<path d="M-36,30 Q-24,24 -12,30 Q0,36 12,30 Q24,24 36,30" fill="none" stroke="#1f4e79" '
+            'stroke-width="2"/>')
+
+
+def mauer():
+    return ('<path d="M-30,30 L-30,-10 L-22,-10 L-22,-18 L-14,-18 L-14,-10 L-6,-10 L-6,-30 L6,-30 L6,-10 L14,-10 '
+            'L14,-18 L22,-18 L22,-10 L30,-10 L30,30 Z" fill="#c2a878" stroke="#6b5530" stroke-width="2"/>'
+            '<path d="M-6,30 L-6,14 Q0,6 6,14 L6,30 Z" fill="#4a3520"/>')
+
+
+def woelfin():
+    return ('<path d="M-30,6 Q-28,-8 -10,-8 L14,-8 L22,-20 L26,-12 L32,-10 L30,-2 L22,0 L18,8 L18,26 L12,26 '
+            'L12,10 L-14,10 L-16,26 L-22,26 L-22,10 Q-30,10 -34,0 Z" fill="#6a6a6a" stroke="#333" '
+            'stroke-width="1.5"/><circle cx="26" cy="-12" r="1.8" fill="#f2c230"/>')
+
+
+SYMBOLE.update({
+    "eule": eule, "helm": helm, "leier": leier, "bogen": bogen, "fluegelhut": fluegelhut, "hammer": hammer,
+    "muschel": muschel, "traube": traube, "mensch": mensch, "schiff": schiff, "mauer": mauer,
+    "woelfin": woelfin,
+})
+
+
+def kleine_figur(x, y, name, symbol, farbe):
+    """Kleinere Figur für schon bekannte Verwandte (Radius 28, Name in Schrift 24)."""
+    return (f'<g><circle cx="{x}" cy="{y}" r="28" fill="#ffffff" stroke="{farbe}" stroke-width="3"/>'
+            f'<g transform="translate({x} {y}) scale(0.68)">{SYMBOLE[symbol]()}</g>'
+            f'<text x="{x}" y="{y + 54}" text-anchor="middle" font-size="24" fill="{farbe}">{name}</text></g>')
+
+
+def legende_unten(hoehe, zeilen):
+    teile = []
+    for i, (text, farbe) in enumerate(reversed(zeilen)):
+        teile.append(f'<text x="16" y="{hoehe - 20 - 34 * i}" font-size="26" fill="{farbe}">{text}</text>')
+    return "".join(teile)
+
+
+def stufe_2():
+    """Seite 1.2: die sechs Geschwister klein und grau, darunter die acht Kinder des Jupiter."""
+    teile = []
+    geschwister = (("Vesta", "flamme"), ("Ceres", "aehre"), ("Juno", "pfauenfeder"), ("Pluto", "kerberos"),
+                   ("Neptun", "dreizack"), ("Jupiter", "blitz"))
+    xs = (53, 160, 267, 373, 480, 587)
+    teile.append(linie(587, 120, 587, 160))
+    teile.append(linie(24, 160, 587, 160))
+    kinder = (("Minerva", "eule"), ("Mars", "helm"), ("Vulcanus", "hammer"), ("Apollo", "leier"),
+              ("Diana", "bogen"), ("Merkur", "fluegelhut"), ("Venus", "muschel"), ("Bacchus", "traube"))
+    reihen_y = (240, 430, 620)
+    spalten = (107, 320, 533)
+    teile.append(linie(24, 160, 24, 550))
+    for i, y in enumerate(reihen_y):
+        bar = y - 70
+        if i > 0:
+            teile.append(linie(24, bar, 533 if i < 2 else 320, bar))
+        anzahl = 3 if i < 2 else 2
+        for x in spalten[:anzahl]:
+            teile.append(linie(x, bar, x, y - R))
+    for (x, (name, symbol)) in zip(xs, geschwister):
+        teile.append(kleine_figur(x, 50, name, symbol, ALT))
+    for k, (name, symbol) in enumerate(kinder):
+        teile.append(figur(spalten[k % 3], reihen_y[k // 3], name, symbol, NEU))
+    hoehe = 830
+    teile.append(legende_unten(hoehe, [("Linien: Eltern und Kinder", "#333"),
+                                       ("grau: schon bekannt", ALT), ("dunkelrot: neu auf dieser Seite", NEU)]))
+    return hoehe, "".join(teile), (
+        "Stammbaum: oben klein die sechs Geschwister, darunter die acht Kinder des Jupiter: Minerva, Mars, Vulcanus, "
+        "Apollo, Diana, Merkur, Venus und Bacchus, jedes mit seinem Attribut")
+
+
+def stufe_3():
+    """Seite 1.5: Venus und Anchises, ihr Sohn Aeneas, dessen Sohn Julus, dann die Könige von Alba Longa."""
+    teile = [linie(200, 70, 440, 70), linie(320, 70, 320, 210), linie(320, 326, 320, 390)]
+    teile.append(kleine_figur(200, 70, "Venus", "muschel", ALT))
+    teile.append(figur(440, 70, "Anchises", "mensch", NEU))
+    teile.append(figur(320, 250, "Aeneas", "schiff", NEU))
+    teile.append(figur(320, 430, "Julus", "mauer", NEU))
+    teile.append(f'<line x1="320" y1="510" x2="320" y2="560" stroke="{LINIE}" stroke-width="3" '
+                 'stroke-dasharray="8 6"/>')
+    teile.append('<text x="320" y="592" text-anchor="middle" font-size="26" fill="#333">viele Generationen:</text>')
+    teile.append('<text x="320" y="624" text-anchor="middle" font-size="26" fill="#333">Könige von Alba Longa</text>')
+    hoehe = 760
+    teile.append(legende_unten(hoehe, [("gestrichelt: viele Generationen", "#333"),
+                                       ("grau: schon bekannt", ALT), ("dunkelrot: neu auf dieser Seite", NEU)]))
+    return hoehe, "".join(teile), (
+        "Stammbaum: die Göttin Venus und der Trojaner Anchises, darunter ihr Sohn Aeneas mit einem Schiff, darunter "
+        "sein Sohn Julus mit einer Stadtmauer, dann gestrichelt viele Generationen von Königen von Alba Longa")
+
+
+def stufe_4():
+    """Seite 1.6: die Linie von Venus bis Julus grau, dann Rhea Silvia und Mars mit Romulus und Remus."""
+    teile = [linie(200, 50, 440, 50), linie(320, 50, 320, 150), linie(320, 242, 320, 280)]
+    teile.append(kleine_figur(200, 50, "Venus", "muschel", ALT))
+    teile.append(kleine_figur(440, 50, "Anchises", "mensch", ALT))
+    teile.append(kleine_figur(320, 180, "Aeneas", "schiff", ALT))
+    teile.append(kleine_figur(320, 310, "Julus", "mauer", ALT))
+    teile.append(f'<line x1="320" y1="372" x2="320" y2="410" stroke="{LINIE}" stroke-width="3" '
+                 'stroke-dasharray="8 6"/>')
+    teile.append('<text x="320" y="440" text-anchor="middle" font-size="24" fill="#333">Könige von Alba Longa</text>')
+    teile.append(f'<line x1="320" y1="452" x2="320" y2="490" stroke="{LINIE}" stroke-width="3" '
+                 'stroke-dasharray="8 6"/>')
+    teile.append(linie(320, 490, 200, 490))
+    teile.append(linie(200, 490, 200, 520))
+    teile.append(linie(200, 560, 440, 560))
+    teile.append(linie(320, 560, 320, 680))
+    teile.append(linie(200, 680, 440, 680))
+    teile.append(linie(200, 680, 200, 710))
+    teile.append(linie(440, 680, 440, 710))
+    teile.append(figur(200, 560, "Rhea Silvia", "flamme", NEU))
+    teile.append(kleine_figur(440, 560, "Mars", "helm", ALT))
+    teile.append(figur(200, 750, "Romulus", "woelfin", NEU))
+    teile.append(figur(440, 750, "Remus", "woelfin", NEU))
+    hoehe = 960
+    teile.append(legende_unten(hoehe, [("gestrichelt: viele Generationen", "#333"),
+                                       ("grau: schon bekannt", ALT), ("dunkelrot: neu auf dieser Seite", NEU)]))
+    return hoehe, "".join(teile), (
+        "Stammbaum: oben grau Venus und Anchises, Aeneas und Julus, gestrichelt die Könige von Alba Longa. Darunter "
+        "Rhea Silvia mit einer Flamme und der Gott Mars, ihre Zwillinge Romulus und Remus mit einer Wölfin")
+
+
+def helden():
+    """Seite 1.3: wer im Trojanischen Krieg auf welcher Seite stand."""
+    teile = ['<rect x="12" y="12" width="300" height="350" rx="12" fill="#eef3f8" stroke="#1f4e79" stroke-width="3"/>',
+             '<rect x="328" y="12" width="300" height="350" rx="12" fill="#f8eeee" stroke="#8b1e1e" stroke-width="3"/>',
+             '<text x="162" y="56" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f4e79">Griechen</text>',
+             '<text x="478" y="56" text-anchor="middle" font-size="30" font-weight="bold" fill="#8b1e1e">Trojaner</text>']
+    for i, name in enumerate(("Menelaos", "Agamemnon", "Achill", "Odysseus")):
+        teile.append(f'<text x="162" y="{120 + 64 * i}" text-anchor="middle" font-size="28" fill="#1f2f3f">{name}</text>')
+    for i, name in enumerate(("Priamos", "Hektor", "Paris", "Aeneas")):
+        teile.append(f'<text x="478" y="{120 + 64 * i}" text-anchor="middle" font-size="28" fill="#3f1f1f">{name}</text>')
+    teile.append('<text x="320" y="420" text-anchor="middle" font-size="28" fill="#333">Helena: von Sparta nach Troja</text>')
+    teile.append('<path d="M120,448 L520,448" stroke="#333" stroke-width="3"/><polygon points="530,448 516,440 516,456" fill="#333"/>')
+    return 480, "".join(teile), (
+        "Zwei Kästen. Griechen: Menelaos, Agamemnon, Achill, Odysseus. Trojaner: Priamos, Hektor, Paris, Aeneas. "
+        "Darunter ein Pfeil: Helena kam von Sparta nach Troja")
+
+
+DATEIEN = {
+    "stammbaum-1": stufe_1, "stammbaum-2": stufe_2, "stammbaum-3": stufe_3, "stammbaum-4": stufe_4,
+    "helden": helden,
+}
 
 
 def svg(hoehe, inhalt, titel):
@@ -141,10 +350,10 @@ def svg(hoehe, inhalt, titel):
 def main():
     ziel = Path(__file__).resolve().parents[2] / "src" / "images"
     ziel.mkdir(parents=True, exist_ok=True)
-    for nummer, stufe in STUFEN.items():
+    for name, stufe in DATEIEN.items():
         hoehe, inhalt, titel = stufe()
-        (ziel / f"stammbaum-{nummer}.svg").write_text(svg(hoehe, inhalt, titel), encoding="utf-8")
-        print(f"src/images/stammbaum-{nummer}.svg")
+        (ziel / f"{name}.svg").write_text(svg(hoehe, inhalt, titel), encoding="utf-8")
+        print(f"src/images/{name}.svg")
 
 
 if __name__ == "__main__":
