@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Die Götter kennst du jetzt. Auf dieser Seite schauen sie auf Troja, eine Stadt an der Küste Kleinasiens.
+          Die Götter kennst du jetzt. Auf dieser Seite schauen sie auf Troja, eine Stadt an der Küste Kleinasiens. Die Sage ist griechisch, wir nennen die Götter aber weiter mit ihren römischen Namen, so wie die Römer sie erzählten.
           Danach kannst du die Sage vom Trojanischen Krieg in der richtigen Reihenfolge erzählen und sagen, was daran
           Sage und was Geschichte ist.
       - type: single-choice
@@ -32,8 +32,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Die Sage erzählt: Bei einer Hochzeit, zu der alle Götter kamen, warf Eris, die Göttin des Streits, einen goldenen Apfel
-          unter die Gäste. Darauf stand „Der Schönsten“. Juno, Minerva und Venus stritten darum. Jupiter ließ Paris
+          Die Sage erzählt: Zu einer Hochzeit waren alle Götter eingeladen, nur Eris nicht, die Göttin des Streits.
+          Wütend warf sie einen goldenen Apfel unter die Gäste. Darauf stand „Der Schönsten“. Juno, Minerva und Venus stritten darum. Jupiter ließ Paris
           entscheiden, einen Prinzen aus Troja. Venus versprach ihm die schönste Frau der Welt. Paris gab ihr den
           Apfel.
       - type: text
@@ -53,7 +53,7 @@ blocks:
       - type: text
         text: >-
           Der stärkste Grieche war Achill. Er besiegte Hektor, den besten Kämpfer Trojas, im Zweikampf. Später traf
-          ihn ein Pfeil des Paris an der Ferse, seiner einzigen verwundbaren Stelle. Daher sagen wir heute
+          ihn ein Pfeil des Paris, von Apollo gelenkt, an der Ferse, seiner einzigen verwundbaren Stelle. Daher sagen wir heute
           „Achillesferse“ für eine Schwachstelle.
       - type: text
         text: >-
@@ -75,7 +75,7 @@ blocks:
           - type: text
             text: >-
               Die Stadt Troja gab es wirklich: Archäologen haben ihre Reste in der heutigen Türkei ausgegraben. Ob es
-              den Krieg so gab, weiß niemand. Erzählt hat ihn der Dichter Homer, Jahrhunderte später. Der Trojanische
+              den Krieg so gab, weiß niemand. Einen Teil davon erzählt der Dichter Homer in der Ilias, Jahrhunderte später. Das hölzerne Pferd kennen wir aus anderen Dichtungen. Der Trojanische
               Krieg ist eine Sage.
   - type: section
     id: woerter

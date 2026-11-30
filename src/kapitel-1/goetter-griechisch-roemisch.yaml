@@ -51,7 +51,7 @@ blocks:
         text: >-
           Die Mythen erzählen: Minerva sprang erwachsen aus Jupiters Kopf. Mars und Vulcanus sind Söhne der Juno,
           Apollo und Diana Zwillinge. Venus ist nach Homer eine Tochter Jupiters, nach einer anderen Sage stieg sie aus
-          dem Schaum des Meeres. Mit Jupiter, Juno, Neptun, Ceres und Vesta sind es die zwölf olympischen Götter.
+          dem Schaum des Meeres. Ohne Bacchus, aber mit Jupiter, Juno, Neptun, Ceres und Vesta sind es die zwölf olympischen Götter. Bacchus kam erst später dazu.
       - type: table
         caption: Wer ist wofür zuständig? In Klammern steht der griechische Name.
         header: [Gottheit, Bereich]
@@ -131,7 +131,7 @@ blocks:
             right: Merkur
           - left: Ein Jäger vor der Jagd
             right: Diana
-          - left: Ein Sänger vor dem Fest
+          - left: Ein Sänger vor seinem Auftritt
             right: Apollo
           - left: Ein Weinbauer vor der Lese
             right: Bacchus

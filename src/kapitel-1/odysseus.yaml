@@ -36,7 +36,7 @@ blocks:
           Hause. Erzählt hat das der Dichter Homer in der Odyssee.
       - type: text
         text: >-
-          Zuerst gerieten Odysseus und seine Gefährten in die Höhle des Kyklopen Polyphem, eines einäugigen Riesen.
+          Nach ersten Abenteuern gerieten Odysseus und seine Gefährten in die Höhle des Kyklopen Polyphem, eines einäugigen Riesen.
           Odysseus sagte, er heiße „Niemand“. Er machte den Riesen betrunken und blendete ihn. Als Polyphem rief:
           „Niemand tut mir etwas!“, kam ihm keiner zu Hilfe. Polyphems Vater war Neptun. Von nun an war der Gott des
           Meeres zornig auf Odysseus.
@@ -81,7 +81,7 @@ blocks:
           - target: Circē
             source: Kirke, eine Zauberin
             gender: f
-          - target: Sīrēnes
+          - target: Sīrēnēs
             source: die Sirenen
             gender: f
           - target: Scylla
@@ -105,7 +105,7 @@ blocks:
         explanation: Odysseus war ein Grieche. Mit seiner List vom hölzernen Pferd besiegten die Griechen Troja.
       - type: matching
         id: station-gefahr
-        text: Ordne jeder Station die Gefahr zu, die dort wartete.
+        text: Ordne jeder Station zu, was dort geschah.
         pairs:
           - left: Polyphem
             right: Einäugiger Riese in einer Höhle

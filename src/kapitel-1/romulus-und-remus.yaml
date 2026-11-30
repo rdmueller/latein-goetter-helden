@@ -25,15 +25,14 @@ blocks:
             message: Du hast 753 von 2000 abgezogen. Die Jahre vor Christi Geburt musst du aber dazuzählen.
         hint: Zähle die Jahre bis Christi Geburt und die Jahre danach zusammen.
         explanation: >-
-          Von 753 v. Chr. bis Christi Geburt sind es rund 753 Jahre, danach 2000. Weil es kein Jahr 0 gibt, sind es
-          genau 2752 Jahre.
+          753 + 2000 = 2753. Weil es kein Jahr 0 gibt, zieht man 1 ab: 2752 Jahre.
   - type: section
     id: erklaerung
     title: Die Zwillinge und die Wölfin
     blocks:
       - type: text
         text: >-
-          Die Sage erzählt: In Alba Longa herrschte König Amulius. Er hatte seinen älteren Bruder vom Thron gestoßen.
+          Die Sage erzählt: Julus, der Sohn des Aeneas, hatte Alba Longa gegründet. Viele Generationen später herrschte dort König Amulius. Er hatte seinen älteren Bruder vom Thron gestoßen.
           Dessen Tochter Rhea Silvia musste Priesterin der Vesta werden, damit sie keine Kinder bekam. Doch der Gott
           Mars wurde Vater ihrer Zwillinge Romulus und Remus.
       - type: figure
@@ -54,13 +53,13 @@ blocks:
           Gemälde. Am Ufer eines Flusses liegt eine Wölfin, zwei kleine Kinder trinken bei ihr. Links sitzt ein alter
           Mann mit Bart, rechts kommt ein Hirte mit Hut aus dem Gebüsch.
         caption: >-
-          Peter Paul Rubens malte die Szene um 1615. Links sitzt der Flussgott Tiber, rechts kommt der Hirte Faustulus.
+          Peter Paul Rubens malte die Szene um 1615. Links sitzt der Flussgott Tiber, rechts kommt ein Hirte, wohl Faustulus.
           Das Bild hängt in den Kapitolinischen Museen in Rom.
         source: "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Romulus_and_Remus_-_Google_Art_Project.jpg"
         licence: gemeinfrei
       - type: text
         text: >-
-          Als Erwachsene vertrieben die Brüder Amulius. Dann wollten sie dort eine Stadt gründen, wo sie gerettet
+          Als Erwachsene stürzten die Brüder Amulius und gaben ihrem Großvater den Thron zurück. Dann wollten sie dort eine Stadt gründen, wo sie gerettet
           worden waren. Doch sie stritten, wer König werden sollte. Im Streit kam Remus ums Leben. Der Geschichtsschreiber
           Livius erzählt zwei Fassungen: Remus starb im Handgemenge, oder Romulus tötete ihn, weil er über die neue
           Mauer gesprungen war. Romulus wurde der erste König. Nach ihm heißt die Stadt Rom.
@@ -116,7 +115,7 @@ blocks:
           - Rhea Silvia bekommt Zwillinge.
           - Die Zwillinge werden auf dem Tiber ausgesetzt.
           - Faustulus zieht die Brüder groß.
-          - Die Brüder vertreiben Amulius.
+          - Die Brüder stürzen Amulius.
           - Romulus wird der erste König Roms.
         explanation: Erst der Thronraub des Amulius, dann die Zwillinge, ihre Rettung und ihr Sieg über Amulius. Zuletzt gründet Romulus Rom.
       - type: true-false
