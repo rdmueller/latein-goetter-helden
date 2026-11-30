@@ -35,7 +35,7 @@ Lernende im 1. und 2. Lateinjahr lernen die wichtigsten griechischen und römisc
 - Keine Wiederholungsseite: `roemische-goetter` hat kein `requires`; die beiden anderen bauen nur auf Seiten dieser App auf (aus der Karte).
 - Durchgehendes Bild: ein **Stammbaum** (SVG, Seite für Seite um Figuren mit Attribut erweitert) und eine **Reisekarte** Olymp → Troja → Irrfahrten → Karthāgō → Latium → Rom (guess). Kapitel 2 hängt Helden der griechischen Sagen an den Stammbaum und Tempel/Kult an die Karte.
 - Keine erfundenen Kinder; die „Geschichte“ ist die Reise selbst: jede Seite endet an der nächsten Station (guess).
-- Nur Deutsch (guess). Lateinische Namen mit Makrons, griechische Namen in Umschrift mit Längen (Hēra, Athēnē) wie im Bauauftrag.
+- Nur Deutsch (guess). Römische Namen lateinisch mit Makrons, griechische Namen in deutscher Schreibung ohne Makrons (Creator).
 - Bilder: vor allem selbst gezeichnete SVGs; dazu höchstens 2 gemeinfreie Gemälde von Wikimedia Commons (PD-Art), Nachweis im Bild (guess). Keine Fotos von 3D-Objekten mit unklarer Lizenz.
 - Übungen: nur von der App geprüfte Aufgaben; Schreibaufgaben mit `accents: ok`, der Aufgabentext sagt, dass Makrons nicht nötig sind.
 
@@ -148,6 +148,8 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
 - Languages: nicht genannt → Deutsch (guess).
 - Look and feel: fixed by the archetype.
 - Terms: Götter, Helden, Sage/Mythos, Attribut, Stammbaum (aus dem Bauauftrag).
+- Creator-Antwort Checkpoint Recherche und Plan: „Plan: freigegeben. 6 Seiten (2 je Baustein) passen, Odysseus gehört laut Karte (iCan von `trojanischer-krieg`) hinein. Die Reise als Geschichte ohne erfundene Kinder: ja. Barocci und Rubens sind gemeinfrei (Fotos gemeinfreier 2D-Werke auf Commons sind PD), mit Nachweis.“
+- Schreibweisen (Creator): „Römische Namen lateinisch mit Makrons … Griechische Namen in der üblichen deutschen Schreibung ohne Makrons: Zeus, Hera, Athene, Poseidon, Hades, Hermes, Hephaistos, Aphrodite, Dionysos, Achill(eus), Hektor, Odysseus, Helena, Paris. Troja im deutschen Text als ‚Troja‘; lateinisch nur, wenn nötig, als Trōia. Numitor weglassen. Apollō/Apollon: in der Paar-Übung kennzeichnen, dass der Name gleich bleibt (Regel 8). Bei Bacchus kurz nennen, dass die Römer ihn auch Līber nannten, aber nicht abfragen. Plūtō: nicht mit dem Zwergplaneten verwechseln lassen.“
 - Finding the app: nicht genannt → „Latein Götter“, „Trojanischer Krieg“, „Gründungssage Rom“, „Aeneas Romulus Remus“ (guess).
 
 ## Plan
