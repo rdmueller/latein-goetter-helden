@@ -295,9 +295,9 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] (skipped: doppelt eingetragen, schon erledigt) Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -318,6 +318,32 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# entries/latein-goetter-helden.yaml (ohne commit; der kommt nach dem Veröffentlichen)
+title: Götter und Helden
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Du lernst die Götter der Griechen und Römer mit ihren Attributen kennen und folgst den Sagen vom Olymp über den
+  Trojanischen Krieg und die Irrfahrten des Odysseus bis zu Aeneas, Romulus und Remus. Ein Stammbaum und eine
+  Sagen-Karte wachsen dabei mit. Auf jeder Seite ordnest du zu, bringst Sagen in die richtige Reihenfolge und schreibst
+  die lateinischen Namen.
+url: https://rdmueller.github.io/latein-goetter-helden/
+keywords:
+  - Latein Götter
+  - griechische und römische Götter
+  - Trojanischer Krieg
+  - Odyssee
+  - Aeneas
+  - Romulus und Remus
+  - Gründungssage Rom
+strand: latein/antike-kultur
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-goetter-helden
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
 ```
 
 ## Retrospective
