@@ -47,6 +47,8 @@ LAENDER = [
     # Kleinasien
     [(31, 41.1), (29.1, 41.0), (27.5, 40.4), (26.6, 40.3), (26.1, 39.9), (26.2, 39.4), (26.8, 38.6), (27.3, 37.0),
      (28.5, 36.6), (30.5, 36.5), (31, 36.6)],
+    # Ithaka (Insel)
+    [(20.55, 38.55), (20.75, 38.5), (20.7, 38.3), (20.6, 38.35)],
     # Kreta
     [(23.5, 35.5), (24.5, 35.6), (26.3, 35.3), (26.0, 35.0), (24.5, 35.1), (23.6, 35.2)],
     # Nordafrika
@@ -63,7 +65,7 @@ ORTE = {
 # Lage der Beschriftung relativ zum Punkt: (dx, dy, text-anchor)
 BESCHRIFTUNG = {
     "Olymp": (-12, -10, "end"), "Sparta": (-12, 22, "end"), "Troja": (12, -10, "start"),
-    "Ithaka": (-12, 8, "end"), "Karthago": (0, 34, "middle"), "Latium": (-14, 30, "end"),
+    "Ithaka": (-14, 8, "end"), "Karthago": (0, 34, "middle"), "Latium": (-14, 30, "end"),
     "Rom": (12, -8, "start"), "Kreta": (0, 40, "middle"),
 }
 
@@ -103,9 +105,19 @@ def ort(name, farbe="#222", fett=False):
             f'stroke="#ffffff" stroke-width="5" paint-order="stroke">{name}</text>')
 
 
-def karte(orte, wege, legende, neu=()):
+TIBER = [(13.0, 42.9), (12.7, 42.4), (12.5, 41.9), (12.25, 41.73)]
+
+
+def fluss(punkte):
+    d = "M" + " L".join(f"{x},{y}" for x, y in (p(*q) for q in punkte))
+    return f'<path d="{d}" fill="none" stroke="#4a86b8" stroke-width="3"/>'
+
+
+def karte(orte, wege, legende, neu=(), tiber=False):
     teile = [f'<rect width="{BREITE}" height="{KARTE_H}" fill="{MEER}"/>']
     teile += [flaeche(l) for l in LAENDER]
+    if tiber:
+        teile.append(fluss(TIBER))
     teile += wege
     teile += [ort(o, "#8b1e1e" if o in neu else "#222", o in neu) for o in orte]
     hoehe = KARTE_H + 40 + 34 * len(legende)
@@ -151,11 +163,12 @@ def stufe_3():
 
 
 def stufe_4():
-    hoehe, inhalt = karte(["Olymp", "Troja", "Karthago", "Latium", "Rom"],
-                          [weg(WEG_AENEAS, "#d9a0a0", "none")],
-                          [("blass: Reise des Aeneas", "#a05050", None), HINWEIS], neu=("Rom",))
-    return hoehe, inhalt, ("Schematische Karte mit Troja, Karthago und Latium. Blass die Reise des Aeneas. Neu und rot "
-                           "markiert: Rom in Latium, am Fluss Tiber.")
+    hoehe, inhalt = karte(["Olymp", "Troja", "Ithaka", "Kreta", "Karthago", "Latium", "Rom"],
+                          [weg(WEG_ODYSSEUS, "#9fb6cc", "12 8"), weg(WEG_AENEAS, "#d9a0a0", "none")],
+                          [("blass: Irrfahrt des Odysseus und Reise des Aeneas", "#555", None),
+                           ("blaue Linie: der Fluss Tiber", "#4a86b8", None), HINWEIS], neu=("Rom",), tiber=True)
+    return hoehe, inhalt, ("Schematische Karte mit allen Stationen: Olymp, Troja, Ithaka, Kreta, Karthago und Latium, "
+                           "blass die Wege von Odysseus und Aeneas. Neu und rot markiert: Rom in Latium, am Fluss Tiber.")
 
 
 STUFEN = {1: stufe_1, 2: stufe_2, 3: stufe_3, 4: stufe_4}

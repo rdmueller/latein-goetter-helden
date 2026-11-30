@@ -33,19 +33,20 @@ blocks:
       - type: text
         text: >-
           Die Sage erzählt: Julus, der Sohn des Aeneas, hatte Alba Longa gegründet. Viele Generationen später herrschte dort König Amulius. Er hatte seinen älteren Bruder vom Thron gestoßen.
-          Dessen Tochter Rhea Silvia musste Priesterin der Vesta werden, damit sie keine Kinder bekam. Doch der Gott
+          Dessen Tochter Rhea Silvia musste Priesterin der Vesta werden. Diese Priesterinnen durften nicht heiraten. So
+          sollte sie keine Kinder bekommen. Doch der Gott
           Mars wurde Vater ihrer Zwillinge Romulus und Remus.
       - type: figure
         image: images/stammbaum-4.svg
         alt: >-
           Stammbaum: oben grau Venus und Anchises, Aeneas und Julus, gestrichelt die Könige von Alba Longa. Darunter
           Rhea Silvia mit einer Flamme und der Gott Mars, ihre Zwillinge Romulus und Remus mit einer Wölfin.
-        caption: Der Stammbaum ist vollständig. Rhea Silvia stammt von den Königen von Alba Longa ab.
+        caption: Der Stammbaum verbindet jetzt Venus und Mars mit Romulus und Remus. Rhea Silvia stammt von den Königen von Alba Longa ab.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: text
         text: >-
-          Amulius ließ die Babys in einem Korb auf dem Tiber aussetzen. Der Korb blieb am Ufer hängen. Eine Wölfin
+          Amulius ließ die Babys in einem Korb auf dem Fluss Tiber aussetzen. Der Korb blieb am Ufer hängen. Eine Wölfin
           fand die Kinder und säugte sie. Der Hirte Faustulus nahm sie mit und zog sie mit seiner Frau groß.
       - type: figure
         image: images/rubens-romulus-remus.jpg
@@ -59,10 +60,9 @@ blocks:
         licence: gemeinfrei
       - type: text
         text: >-
-          Als Erwachsene stürzten die Brüder Amulius und gaben ihrem Großvater den Thron zurück. Dann wollten sie dort eine Stadt gründen, wo sie gerettet
-          worden waren. Doch sie stritten, wer König werden sollte. Im Streit kam Remus ums Leben. Der Geschichtsschreiber
-          Livius erzählt zwei Fassungen: Remus starb im Handgemenge, oder Romulus tötete ihn, weil er über die neue
-          Mauer gesprungen war. Romulus wurde der erste König. Nach ihm heißt die Stadt Rom.
+          Als Erwachsene stürzten die Brüder Amulius und gaben den Thron ihrem Großvater zurück, dem älteren Bruder des Amulius. Dann wollten sie dort eine Stadt gründen, wo sie gerettet
+          worden waren. Doch sie stritten, wer König werden sollte. Im Streit kam Remus ums Leben. Livius erzählt zwei Fassungen: Remus starb im Handgemenge, oder Romulus tötete ihn, weil er über die Mauer
+          gesprungen war, die Romulus gerade baute. Romulus wurde der erste König. Nach ihm heißt die Stadt Rom.
       - type: note
         title: "Merke: 753 ist Überlieferung"
         blocks:
@@ -73,7 +73,7 @@ blocks:
       - type: text
         text: >-
           Was die Sage für die Römer bedeutete: Sie stammten von Venus ab, über Aeneas, und von Mars, über Romulus.
-          Ihre Stadt schien von den Göttern gewollt. Die Familie des Julius Caesar führte sich sogar auf Julus zurück.
+          Ihre Stadt schien von den Göttern gewollt. Die Familie des berühmten Feldherrn Julius Caesar führte sich sogar auf Julus zurück.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -162,8 +162,8 @@ blocks:
       - type: figure
         image: images/karte-4.svg
         alt: >-
-          Schematische Karte mit Troja, Karthago und Latium. Blass die Reise des Aeneas. Neu und rot markiert: Rom in
-          Latium, am Fluss Tiber.
+          Schematische Karte mit allen Stationen: Olymp, Troja, Ithaka, Kreta, Karthago und Latium, blass die Wege von
+          Odysseus und Aeneas. Neu und rot markiert: Rom in Latium, am Fluss Tiber.
         caption: Die Reise ist am Ziel. Rom liegt in Latium am Tiber.
         source: eigene Zeichnung
         licence: CC0-1.0

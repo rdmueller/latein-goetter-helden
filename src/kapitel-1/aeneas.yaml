@@ -39,8 +39,8 @@ blocks:
           Gemälde. Ein Krieger mit Helm trägt einen alten Mann auf dem Rücken, der kleine Figuren in der Hand hält.
           Links läuft ein Kind, rechts eine Frau. Im Hintergrund brennen Gebäude.
         caption: >-
-          So malte Federico Barocci 1598 die Flucht aus Troja. Das Bild hängt in der Galleria Borghese in Rom. Es
-          entstand rund 1600 Jahre nach der Aeneis.
+          So malte Federico Barocci 1598 die Flucht aus Troja, rund 1600 Jahre nach dem römischen Dichter Vergil.
+          Rechts flieht Kreusa, die Frau des Aeneas. Das Bild hängt in der Galleria Borghese in Rom.
         source: "https://commons.wikimedia.org/wiki/File:Aeneas%27_Flight_from_Troy_by_Federico_Barocci.jpg"
         licence: gemeinfrei
       - type: figure
@@ -53,7 +53,7 @@ blocks:
         licence: CC0-1.0
       - type: text
         text: >-
-          Juno hasste die Trojaner seit dem Urteil des Paris. Sie schickte einen Sturm, der die Schiffe nach Karthago
+          Aeneas fuhr mit seinen Schiffen über Kreta und Sizilien. Juno hasste die Trojaner seit dem Urteil des Paris. Sie schickte einen Sturm, der die Schiffe nach Karthago
           in Afrika trieb. Dort herrschte die Königin Dido. Sie verliebte sich in Aeneas und wollte, dass er bleibt.
           Doch Jupiter schickte Merkur: Aeneas sollte in Italien ein neues Reich gründen. Aeneas fuhr ab. Dido blieb
           verzweifelt zurück.
@@ -68,8 +68,8 @@ blocks:
       - type: text
         text: >-
           Nach vielen Jahren kam Aeneas nach Latium. Er heiratete Lavinia, die Tochter des Königs Latinus, und
-          gründete die Stadt Lavinium. Sein Sohn Julus gründete später Alba Longa. Die Reise erzählt der römische
-          Dichter Vergil in der Aeneis, die Zeit danach zum Beispiel der Geschichtsschreiber Livius.
+          gründete die Stadt Lavinium. Sein Sohn Julus gründete später Alba Longa. Die Reise erzählt Vergil in
+          seinem Gedicht Aeneis, die Zeit danach zum Beispiel der römische Geschichtsschreiber Livius.
       - type: note
         title: Merke
         blocks:

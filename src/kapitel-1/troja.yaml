@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Die Götter kennst du jetzt. Auf dieser Seite schauen sie auf Troja, eine Stadt an der Küste Kleinasiens. Die Sage ist griechisch, wir nennen die Götter aber weiter mit ihren römischen Namen, so wie die Römer sie erzählten.
+          Die Götter kennst du jetzt. Auf dieser Seite schauen sie auf Troja, eine Stadt an der Küste Kleinasiens. Die Götter nennen wir weiter römisch, wie die Römer.
           Danach kannst du die Sage vom Trojanischen Krieg in der richtigen Reihenfolge erzählen und sagen, was daran
           Sage und was Geschichte ist.
       - type: single-choice
@@ -35,7 +35,7 @@ blocks:
           Die Sage erzählt: Zu einer Hochzeit waren alle Götter eingeladen, nur Eris nicht, die Göttin des Streits.
           Wütend warf sie einen goldenen Apfel unter die Gäste. Darauf stand „Der Schönsten“. Juno, Minerva und Venus stritten darum. Jupiter ließ Paris
           entscheiden, einen Prinzen aus Troja. Venus versprach ihm die schönste Frau der Welt. Paris gab ihr den
-          Apfel.
+          Apfel. Das nennt man das Urteil des Paris.
       - type: text
         text: >-
           Die schönste Frau war Helena, die Frau des Königs Menelaos von Sparta. Paris nahm sie mit nach Troja. Da
@@ -47,7 +47,9 @@ blocks:
         alt: >-
           Zwei Kästen. Griechen: Menelaos, Agamemnon, Achill, Odysseus. Trojaner: Priamos, Hektor, Paris, Aeneas.
           Darunter ein Pfeil: Helena kam von Sparta nach Troja.
-        caption: Wer kämpfte auf welcher Seite? Priamos war der König von Troja, Hektor und Paris seine Söhne.
+        caption: >-
+          Wer kämpfte auf welcher Seite? Priamos war der König von Troja, Hektor und Paris seine Söhne. Auch Aeneas,
+          ein Verwandter des Königs, kämpfte für Troja.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: text
@@ -57,7 +59,7 @@ blocks:
           „Achillesferse“ für eine Schwachstelle.
       - type: text
         text: >-
-          Am Ende siegte eine List des Odysseus. Die Griechen bauten ein riesiges hölzernes Pferd und versteckten
+          Am Ende siegte eine List des Griechen Odysseus, des Königs von Ithaka. Die Griechen bauten ein riesiges hölzernes Pferd und versteckten
           Krieger darin. Dann segelten sie scheinbar ab. Die Trojaner hielten das Pferd für ein Geschenk an die Götter
           und zogen es in die Stadt. Nachts stiegen die Krieger heraus und öffneten die Tore. Troja ging in Flammen
           auf.
@@ -66,7 +68,7 @@ blocks:
         alt: >-
           Schematische Karte von Italien, Griechenland und Kleinasien. Markiert sind der Olymp, Sparta und Troja. Eine
           gepunktete Linie führt von Griechenland übers Meer nach Troja.
-        caption: Die Sagen-Karte wächst ab jetzt mit. Troja lag in der heutigen Türkei.
+        caption: Die Sagen-Karte wächst ab jetzt mit. Die Flotte der Griechen fuhr übers Meer nach Troja, in die heutige Türkei.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: note
@@ -132,6 +134,9 @@ blocks:
                 message: Das ist der griechische Name. Die Römer nannten ihn anders, schau in die Wörter für die Übungen.
           - source: Achill
             target: Achillēs
+            mistakes:
+              - answer: Achill
+                message: Das ist die deutsche Form. Auf Latein hat der Name hinten noch -es.
           - source: Hektor
             target: Hector
             mistakes:
@@ -139,6 +144,9 @@ blocks:
                 message: "Fast: Auf Latein schreibt man c statt k."
           - source: das Pferd
             target: equus
+            mistakes:
+              - answer: Pferd
+                message: Gesucht ist das lateinische Wort. Schau in die Wörter für die Übungen.
         explanation: Odysseus heißt auf Latein Ulixēs, Achill heißt Achillēs, Hektor heißt Hector und das Pferd heißt equus.
       - type: single-choice
         id: warum-pferd

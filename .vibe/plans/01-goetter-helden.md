@@ -86,6 +86,13 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
 - Antike Texte (gemeinfrei, nur Inhalt): Livius, Ab urbe condita I 1–7 (Aenēās, Zwillinge, zwei Fassungen vom Tod des Remus); Vergil, Aeneis; Homer, Ilias und Odyssee.
 - Wikipedia (de): Olympische Götter, Trojanischer Krieg, Troja (Hisarlık), Odyssee, Aeneas, Romulus und Remus, Ab urbe condita (Varronische Zählung 753 v. Chr.).
 
+### Prüfungen in Code
+
+- Musterseite: Lernenden-Check und fachliche Prüfung, Befunde umgesetzt (siehe Checkpoint b).
+- Seiten 1.2–1.6, fachliche Prüfung: 12 Olympier (Bacchus kam später dazu), Eris nicht eingeladen, Homer erzählt nur einen Teil, Polyphem nicht erste Station, Amulius gestürzt, Sīrēnēs, Vergil/Livius, Rechenweg 753 v. Chr., Julius-Caesar-Bezug, Mars-Romulus-Vorgriff erklärt.
+- Ganze App, Lernenden-Check: Pfauenfeder einheitlich, „zwölf“ auf 1.1 entfernt, Kleinasien = heutige Türkei, Homer eingeführt, Odysseus und Aeneas auf 1.3 eingeführt, „Urteil des Paris“ eingeführt, Kreta im Text, Vestalinnen durften nicht heiraten, Tiber als Fluss, Großvater erklärt, letzte Karte mit allen Stationen und Tiber, Ithaka als Insel, Bildunterschriften der Stammbäume präzisiert, fehlende Gründe bei Schreibaufgaben ergänzt.
+- Bleibt: Zuordnung/Reihenfolge melden nur „n von m“ (Laufzeit); Kerberos bei 360 px klein; Karte schematisch.
+
 ### Offen / Abweichungen
 
 - Doppelte Aufgaben in Explore: Im Fallback habe ich die Explainer-Abschnitte von Hand an den archetype-Markern eingefügt; `lernapps skills --archetype explainer` hat sie danach noch einmal eingesetzt. Die Duplikate in Code sind per `plan skip` abgehakt; die zwei in Explore bleiben offen (plan hakt keine frühere Phase ab), inhaltlich erledigt. Tooling-Fund für den Creator.

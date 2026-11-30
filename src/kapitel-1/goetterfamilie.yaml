@@ -18,10 +18,10 @@ blocks:
         options:
           - text: Die Göttin, die das Feuer im Herd hütet
             correct: false
-            info: Sie schützt das Feuer im Haus. Ein Gewitter kommt aber vom Himmel, nicht aus dem Herd.
+            info: Sie schützt das Feuer im Haus. Ein Gewitter kommt aber vom Himmel.
           - text: Der Gott, der über den Himmel herrscht
             correct: true
-            info: Blitz und Donner kommen vom Himmel. Darum schrieben die Römer sie dem Herrscher des Himmels zu.
+            info: Blitz und Donner kommen vom Himmel, also von seinem Herrscher.
           - text: Der Gott, der unter der Erde herrscht
             correct: false
             info: Unter der Erde gibt es kein Gewitter. Blitze zucken am Himmel.
@@ -52,7 +52,7 @@ blocks:
       - type: text
         text: >-
           Die Attribute: Saturn hält eine Sichel, Ops den Stein aus der Sage. Jupiter trägt den Blitz, Neptun den
-          Dreizack. Bei Juno sitzt der Pfau, ihr heiliger Vogel. Pluto bewacht der dreiköpfige Hund Kerberos. Ceres
+          Dreizack. Juno trägt eine Pfauenfeder, denn der Pfau ist ihr heiliger Vogel. Pluto bewacht der dreiköpfige Hund Kerberos. Ceres
           hält eine Ähre, Vesta eine Flamme.
       - type: text
         text: >-
@@ -80,7 +80,7 @@ blocks:
           - type: text
             text: >-
               Pluto wohnt nicht auf dem Olymp, sondern in seinem Reich unter der Erde. Darum zählt man ihn meist nicht
-              zu den zwölf olympischen Göttern. Nach Ceres heißen übrigens die Cerealien, also Getreideflocken.
+              zu den Göttern des Olymp. Nach Ceres heißen übrigens die Cerealien, also Getreideflocken.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -145,7 +145,7 @@ blocks:
           - left: Flamme
             right: Feuer im Herd
         explanation: >-
-          Blitz: Jupiter, Himmel. Pfau: Juno, Ehe. Dreizack: Neptun, Meer. Kerberos: Pluto, Unterwelt. Ähre: Ceres,
+          Blitz: Jupiter, Himmel. Pfauenfeder: Juno, Ehe. Dreizack: Neptun, Meer. Kerberos: Pluto, Unterwelt. Ähre: Ceres,
           Getreide. Flamme: Vesta, Herdfeuer.
       - type: single-choice
         id: ernte-bitten
@@ -156,13 +156,13 @@ blocks:
             info: Vesta hütet das Feuer im Herd und schützt Haus und Familie. Für die Felder ist ihre Schwester Ceres da.
           - text: Juno
             correct: false
-            info: Juno schützt die Ehe und die Frauen. Um die Ernte kümmert sie sich nicht.
+            info: Juno schützt die Ehe und die Frauen, nicht die Ernte.
           - text: Ceres
             correct: true
             info: Ceres ist die Göttin des Getreides und der Ernte.
           - text: Neptun
             correct: false
-            info: Neptun herrscht über das Meer. Die Bäuerin braucht Hilfe für ihre Felder.
+            info: Neptun herrscht über das Meer, nicht über Felder.
         explanation: Für die Ernte war Ceres zuständig.
       - type: language-task
         id: roemische-namen
@@ -177,6 +177,10 @@ blocks:
             target: Neptūnus
             accepted: [Neptun]
             mistakes:
+              - answer: Iuppiter
+                message: Iuppiter herrscht über den Himmel. Gesucht ist das Meer.
+              - answer: Zeus
+                message: Zeus ist der Himmelsgott. Gesucht ist der Gott des Meeres.
               - answer: Plūtō
                 message: Pluto herrscht über die Unterwelt. Gesucht ist der Gott des Meeres.
               - answer: Poseidon
