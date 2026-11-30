@@ -264,7 +264,7 @@ page, which a link. -->
       change: change the pattern first.
       Creator: Musterseite 1.1: Ja, freigegeben – 1.2 bis 1.6 nach diesem Muster.
 - [x] Seite 1.2 Griechisch und römisch: Stammbaum Stufe 2, Tabelle, Merke-Kasten Unterschiede, Übungen
-- [ ] Seite 1.3 Troja: Bildleiste, Kasten Sage oder Geschichte, Stammbaum Helden-Zeile, Sagen-Karte Stufe 1, Übungen
+- [x] Seite 1.3 Troja: Bildleiste, Kasten Sage oder Geschichte, Stammbaum Helden-Zeile, Sagen-Karte Stufe 1, Übungen
 - [ ] Seite 1.4 Odysseus: Sagen-Karte mit Weg des Odysseus, Stationen, Übungen
 - [ ] Seite 1.5 Aenēās: Gemälde Barocci mit Nachweis, Karte mit Weg des Aenēās, Stammbaum Venus bis Iūlus, Übungen
 - [ ] Seite 1.6 Rōmulus und Remus: Gemälde Rubens mit Nachweis, Stammbaum fertig, Merke 753, Übungen, Rückblick Kapitel 1

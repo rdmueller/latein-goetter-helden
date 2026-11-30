@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Trojanische Krieg
+description: "Vom goldenen Apfel bis zum hölzernen Pferd: die Sage vom Krieg um Troja und was davon Geschichte ist."
+competencies: [trojanischer-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Apfel für die Schönste
+    blocks:
+      - type: text
+        text: >-
+          Die Götter kennst du jetzt. Auf dieser Seite schauen sie auf Troja, eine Stadt an der Küste Kleinasiens.
+          Danach kannst du die Sage vom Trojanischen Krieg in der richtigen Reihenfolge erzählen und sagen, was daran
+          Sage und was Geschichte ist.
+      - type: single-choice
+        id: einstieg-streit
+        text: Drei streiten sich um einen Preis, nur eine bekommt ihn. Wie reagieren wohl die zwei anderen?
+        options:
+          - text: Sie freuen sich mit der Siegerin.
+            correct: false
+            info: Das wäre schön. Wer leer ausgeht, ist aber meist enttäuscht.
+          - text: Sie vergessen den Streit sofort.
+            correct: false
+            info: Einen Streit um einen Preis vergisst man nicht so schnell.
+          - text: Sie sind gekränkt und wütend.
+            correct: true
+            info: "Genau das passiert in der Sage: Zwei Göttinnen werden zu Feindinnen."
+        explanation: In der Sage löst so ein Streit einen ganzen Krieg aus.
+  - type: section
+    id: erklaerung
+    title: Zehn Jahre Krieg um Troja
+    blocks:
+      - type: text
+        text: >-
+          Die Sage erzählt: Bei einer Hochzeit, zu der alle Götter kamen, warf Eris, die Göttin des Streits, einen goldenen Apfel
+          unter die Gäste. Darauf stand „Der Schönsten“. Juno, Minerva und Venus stritten darum. Jupiter ließ Paris
+          entscheiden, einen Prinzen aus Troja. Venus versprach ihm die schönste Frau der Welt. Paris gab ihr den
+          Apfel.
+      - type: text
+        text: >-
+          Die schönste Frau war Helena, die Frau des Königs Menelaos von Sparta. Paris nahm sie mit nach Troja. Da
+          segelten die Griechen mit vielen Schiffen nach Troja, angeführt von Agamemnon, dem Bruder des Menelaos.
+          Zehn Jahre lang belagerten sie die Stadt. Juno und Minerva halfen den Griechen, Venus und Mars den
+          Trojanern.
+      - type: figure
+        image: images/helden.svg
+        alt: >-
+          Zwei Kästen. Griechen: Menelaos, Agamemnon, Achill, Odysseus. Trojaner: Priamos, Hektor, Paris, Aeneas.
+          Darunter ein Pfeil: Helena kam von Sparta nach Troja.
+        caption: Wer kämpfte auf welcher Seite? Priamos war der König von Troja, Hektor und Paris seine Söhne.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: text
+        text: >-
+          Der stärkste Grieche war Achill. Er besiegte Hektor, den besten Kämpfer Trojas, im Zweikampf. Später traf
+          ihn ein Pfeil des Paris an der Ferse, seiner einzigen verwundbaren Stelle. Daher sagen wir heute
+          „Achillesferse“ für eine Schwachstelle.
+      - type: text
+        text: >-
+          Am Ende siegte eine List des Odysseus. Die Griechen bauten ein riesiges hölzernes Pferd und versteckten
+          Krieger darin. Dann segelten sie scheinbar ab. Die Trojaner hielten das Pferd für ein Geschenk an die Götter
+          und zogen es in die Stadt. Nachts stiegen die Krieger heraus und öffneten die Tore. Troja ging in Flammen
+          auf.
+      - type: figure
+        image: images/karte-1.svg
+        alt: >-
+          Schematische Karte von Italien, Griechenland und Kleinasien. Markiert sind der Olymp, Sparta und Troja. Eine
+          gepunktete Linie führt von Griechenland übers Meer nach Troja.
+        caption: Die Sagen-Karte wächst ab jetzt mit. Troja lag in der heutigen Türkei.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: note
+        title: "Merke: Sage oder Geschichte?"
+        blocks:
+          - type: text
+            text: >-
+              Die Stadt Troja gab es wirklich: Archäologen haben ihre Reste in der heutigen Türkei ausgegraben. Ob es
+              den Krieg so gab, weiß niemand. Erzählt hat ihn der Dichter Homer, Jahrhunderte später. Der Trojanische
+              Krieg ist eine Sage.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Auf Latein heißen die Figuren fast so wie auf Deutsch. Odysseus nannten die Römer Ulixes.
+      - type: vocabulary
+        caption: Troja auf Latein
+        languages: { source: de, target: la }
+        entries:
+          - target: Trōia
+            source: Troja
+            gender: f
+          - target: Helena
+            source: Helena
+            gender: f
+          - target: Paris
+            source: Paris
+            gender: m
+          - target: Achillēs
+            source: Achill
+            gender: m
+          - target: Hector
+            source: Hektor
+            gender: m
+          - target: Ulixēs
+            source: Odysseus
+            gender: m
+          - target: equus
+            source: das Pferd
+            gender: m
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: krieg-bewiesen
+        text: Archäologen haben bewiesen, dass der Trojanische Krieg genau so stattfand, wie die Sage erzählt.
+        answer: false
+        hint: Lies noch einmal den Kasten „Sage oder Geschichte?“.
+        explanation: Gefunden hat man die Stadt Troja. Ob es den Krieg so gab, weiß niemand.
+      - type: language-task
+        id: namen-latein
+        task: Wie heißen die Figuren auf Latein? Die Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        direction: to-target
+        form: { accents: ok, case: ok }
+        items:
+          - source: Odysseus
+            target: Ulixēs
+            mistakes:
+              - answer: Odysseus
+                message: Das ist der griechische Name. Die Römer nannten ihn anders, schau in die Wörter für die Übungen.
+          - source: Achill
+            target: Achillēs
+          - source: Hektor
+            target: Hector
+            mistakes:
+              - answer: Hektor
+                message: "Fast: Auf Latein schreibt man c statt k."
+          - source: das Pferd
+            target: equus
+        explanation: Odysseus heißt auf Latein Ulixēs, Achill heißt Achillēs, Hektor heißt Hector und das Pferd heißt equus.
+      - type: single-choice
+        id: warum-pferd
+        text: Warum zogen die Trojaner das hölzerne Pferd in ihre Stadt?
+        options:
+          - text: Odysseus hatte sie im Zweikampf dazu gezwungen.
+            correct: false
+            info: Odysseus kämpfte nicht offen, er setzte auf eine List. Die Trojaner sollten nichts merken.
+          - text: Sie hielten es für ein Geschenk und glaubten, die Griechen seien fort.
+            correct: true
+            info: Die Griechen waren nur scheinbar abgesegelt. So fiel die List nicht auf.
+          - text: Die Griechen hatten es ihnen verkauft.
+            correct: false
+            info: Von einem Handel erzählt die Sage nichts. Das Pferd blieb scheinbar zurück, als die Griechen abfuhren.
+        explanation: Die Trojaner fielen auf die List herein, weil sie dachten, der Krieg sei vorbei.
+      - type: ordering
+        id: troja-ordnen
+        text: Bringe die Sage in die richtige Reihenfolge.
+        items:
+          - Eris wirft den goldenen Apfel unter die Gäste.
+          - Paris gibt Venus den Apfel.
+          - Paris nimmt Helena mit nach Troja.
+          - Die Griechen segeln nach Troja.
+          - Achill besiegt Hektor.
+          - Die Trojaner ziehen das Pferd in die Stadt.
+        explanation: Erst der Apfel und das Urteil des Paris, dann Helena und die Fahrt der Griechen. Nach Jahren des Krieges besiegt Achill Hektor, zuletzt kommt das Pferd.
+  - type: section
+    id: ausblick
+    title: So geht die Reise weiter
+    blocks:
+      - type: text
+        text: >-
+          Troja ist gefallen. Zwei Männer machen sich auf eine lange Reise: der Grieche Odysseus und der Trojaner
+          Aeneas. Zuerst folgst du Odysseus.
