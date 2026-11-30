@@ -154,7 +154,9 @@ Latium → Rom. Jede Seite endet an der nächsten Station.
 3. Seitenaufbau wie unter „Content structure“; Muster aus „Exercise patterns“; Filme nur beschreiben, keine
    Filmbilder.
 4. Stammbaum: in `.vibe/tools/stammbaum.py` eine neue Stufe anlegen, SVG erzeugen; Karte entsprechend.
-5. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`; Lernenden-Check und fachliche Prüfung; Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (Kapitel 1: je Seite 2 Übungen, die man nicht raten kann, in 3 Schritten zu je 4).
+6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`; Lernenden-Check und fachliche Prüfung; Commit.
 
 ## Rules learned from mistakes
 
