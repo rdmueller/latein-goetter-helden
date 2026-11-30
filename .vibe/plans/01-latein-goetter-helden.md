@@ -131,7 +131,7 @@ Richtstufe: Latein als 2. Fremdsprache, Lernjahr 1–2 → Teil 1 → 5-6 (Karte
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
 
